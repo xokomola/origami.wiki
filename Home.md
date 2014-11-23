@@ -1,1 +1,6 @@
-Welcome to the origami wiki!
+Welcome to the Origami wiki!
+
+- [[Transformers|Transformers]]
+
+- [[Extractors|Extractors]]
+
