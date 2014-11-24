@@ -9,6 +9,7 @@ let $resources :=
     <selectors>
       <include select="*.xqm"/>
       <include select="**/*.xqm"/>
+      <exclude select="test/*.xqm"/>
       <exclude select="test/**/*.xqm"/>
     </selectors>
   </resources>
