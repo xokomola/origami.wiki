@@ -6,7 +6,7 @@ Back: [[Home]]
 
 Origami templating.
 
-> <a name="ix_d1e27" href="#d1e27">xf:fetch-html</a>, <a name="ix_d1e44" href="#d1e44">xf:parse-html</a>, <a name="ix_d1e61" href="#d1e61">xf:transform</a>, <a name="ix_d1e111" href="#d1e111">xf:extract</a>, <a name="ix_d1e150" href="#d1e150">xf:extract-inner</a>, <a name="ix_d1e167" href="#d1e167">xf:extract-outer</a>, <a name="ix_d1e184" href="#d1e184">xf:text</a>, <a name="ix_d1e195" href="#d1e195">xf:template</a>, <a name="ix_d1e218" href="#d1e218">xf:select</a>, <a name="ix_d1e235" href="#d1e235">xf:wrap</a>, <a name="ix_d1e274" href="#d1e274">xf:unwrap</a>, <a name="ix_d1e350" href="#d1e350">xf:apply</a>, <a name="ix_d1e415" href="#d1e415">xf:matches</a>
+> <a name="ix_d1e350" href="#d1e350">xf:apply</a>, <a name="ix_d1e111" href="#d1e111">xf:extract</a>, <a name="ix_d1e150" href="#d1e150">xf:extract-inner</a>, <a name="ix_d1e167" href="#d1e167">xf:extract-outer</a>, <a name="ix_d1e27" href="#d1e27">xf:fetch-html</a>, <a name="ix_d1e415" href="#d1e415">xf:matches</a>, <a name="ix_d1e44" href="#d1e44">xf:parse-html</a>, <a name="ix_d1e218" href="#d1e218">xf:select</a>, <a name="ix_d1e195" href="#d1e195">xf:template</a>, <a name="ix_d1e184" href="#d1e184">xf:text</a>, <a name="ix_d1e61" href="#d1e61">xf:transform</a>, <a name="ix_d1e274" href="#d1e274">xf:unwrap</a>, <a name="ix_d1e235" href="#d1e235">xf:wrap</a>
 
 See: <a href="https://github.com/xokomola/origami/blob/master/core.xqm">source</a>
 
@@ -14,54 +14,15 @@ See: <a href="https://github.com/xokomola/origami/blob/master/core.xqm">source</
 
 ### core.xqm (0.3)<br/>http://xokomola.com/xquery/origami
 
-####  <a name="d1e27" href="#ix_d1e27">xf:fetch-html</a>
+####  <a name="d1e350" href="#ix_d1e350">xf:apply</a>
 
 ~~~xquery
-xf:fetch-html(
-  $url as item()*)
-  as document-node()
+xf:apply(
+  $nodes as node()*)
+  as element(xf:apply)
 ~~~
 
-Fetch and parse HTML given a URL.
-
-
-####  <a name="d1e44" href="#ix_d1e44">xf:parse-html</a>
-
-~~~xquery
-xf:parse-html(
-  $path as item()*)
-  as document-node()
-~~~
-
-Parse HTML from a filesystem path.
-
-
-####  <a name="d1e61" href="#ix_d1e61">xf:transform</a>
-
-~~~xquery
-xf:transform(
-  $templates as map(*)*,
-  $input as node()*)
-  as node()*
-~~~
-
-Transform input, using the specified templates.
-
-
-~~~xquery
-xf:transform(
-  $templates as map(*)*)
-  as function(node()*) as node()*
-~~~
-
-Returns a Transformer function.
-
-
-~~~xquery
-xf:transform() as item()*
-~~~
-
-Identity transformer.
+Apply to be used from within templates.
 
 
 ####  <a name="d1e111" href="#ix_d1e111">xf:extract</a>
@@ -110,14 +71,50 @@ Returns an extractor function that returns selected nodes,
 only outermost, in document order and duplicates eliminated.
 
 
-####  <a name="d1e184" href="#ix_d1e184">xf:text</a>
+####  <a name="d1e27" href="#ix_d1e27">xf:fetch-html</a>
 
 ~~~xquery
-xf:text() as function(node()*) as node()*
+xf:fetch-html(
+  $url as item()*)
+  as document-node()
 ~~~
 
-Returns a selector step function that returns a text node with
-the space normalized string value of a node.
+Fetch and parse HTML given a URL.
+
+
+####  <a name="d1e415" href="#ix_d1e415">xf:matches</a>
+
+~~~xquery
+xf:matches(
+  $selector as xs:string)
+  as function(*)
+~~~
+
+Returns a function that returns true if the passed in node matches
+the selector string.
+
+
+####  <a name="d1e44" href="#ix_d1e44">xf:parse-html</a>
+
+~~~xquery
+xf:parse-html(
+  $path as item()*)
+  as document-node()
+~~~
+
+Parse HTML from a filesystem path.
+
+
+####  <a name="d1e218" href="#ix_d1e218">xf:select</a>
+
+~~~xquery
+xf:select(
+  $selectors as item()*)
+  as function(node()*) as node()*
+~~~
+
+Compose a selector function from a sequence of selector functions or Xpath 
+expressions.
 
 
 ####  <a name="d1e195" href="#ix_d1e195">xf:template</a>
@@ -137,38 +134,42 @@ the template body.
 Providing invalid matcher returns empty sequence.
 
 
-####  <a name="d1e218" href="#ix_d1e218">xf:select</a>
+####  <a name="d1e184" href="#ix_d1e184">xf:text</a>
 
 ~~~xquery
-xf:select(
-  $selectors as item()*)
-  as function(node()*) as node()*
+xf:text() as function(node()*) as node()*
 ~~~
 
-Compose a selector function from a sequence of selector functions or Xpath 
-expressions.
+Returns a selector step function that returns a text node with
+the space normalized string value of a node.
 
 
-####  <a name="d1e235" href="#ix_d1e235">xf:wrap</a>
-
-~~~xquery
-xf:wrap(
-  $node as element())
-  as function(*)
-~~~
-
-Returns a selector step function that wraps nodes in
-an element `$node`.
-
+####  <a name="d1e61" href="#ix_d1e61">xf:transform</a>
 
 ~~~xquery
-xf:wrap(
-  $node as element(),
-  $nodes as node()*)
+xf:transform(
+  $templates as map(*)*,
+  $input as node()*)
   as node()*
 ~~~
 
-Wraps `$nodes` in element `$node`.
+Transform input, using the specified templates.
+
+
+~~~xquery
+xf:transform(
+  $templates as map(*)*)
+  as function(node()*) as node()*
+~~~
+
+Returns a Transformer function.
+
+
+~~~xquery
+xf:transform() as item()*
+~~~
+
+Identity transformer.
 
 
 ####  <a name="d1e274" href="#ix_d1e274">xf:unwrap</a>
@@ -191,27 +192,26 @@ Removes the outer
 element and returns only the child nodes.
 
 
-####  <a name="d1e350" href="#ix_d1e350">xf:apply</a>
+####  <a name="d1e235" href="#ix_d1e235">xf:wrap</a>
 
 ~~~xquery
-xf:apply(
-  $nodes as node()*)
-  as element(xf:apply)
-~~~
-
-Apply to be used from within templates.
-
-
-####  <a name="d1e415" href="#ix_d1e415">xf:matches</a>
-
-~~~xquery
-xf:matches(
-  $selector as xs:string)
+xf:wrap(
+  $node as element())
   as function(*)
 ~~~
 
-Returns a function that returns true if the passed in node matches
-the selector string.
+Returns a selector step function that wraps nodes in
+an element `$node`.
+
+
+~~~xquery
+xf:wrap(
+  $node as element(),
+  $nodes as node()*)
+  as node()*
+~~~
+
+Wraps `$nodes` in element `$node`.
 
 
 
