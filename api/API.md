@@ -97,10 +97,6 @@ xf:extract-inner(
 Returns an extractor function that returns selected nodes,
 only innermost, in document order and duplicates eliminitated.
 
-TODO: when running on 8.0 20141116.135016 or higher then
-      xf:distinct-nodes() can be removed due to bugfix
-      remove it after 8.0 is released.
-
 
 ####  <a name="d1e167" href="#ix_d1e167">xf:extract-outer</a>
 
