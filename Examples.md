@@ -43,7 +43,7 @@ href="https://github.com/xokomola/origami/blob/master/examples/ny-times.xq">sour
 See: <a
 href="https://github.com/xokomola/origami/blob/master/examples/identity.xq">source</a>
 
-## A simple transformer - uppercase elements and attributes [TODO]
+## A simple transformer - uppercase elements and attributes
 
 Transforms all elements and attributes turning them into uppercase.
 
