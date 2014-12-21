@@ -242,12 +242,6 @@ xf:extract-inner(
 Returns an extractor function that returns selected nodes,
 only innermost, in document order and duplicates eliminitated.
 
-TODO: when using ['*',()] this should delete the element
-
-TODO: this version still suffers from the problem with transforms
-      being done before the inner/outermost which means that 
-      they still frustrate the distinct/duplicate nodes stuff
-
 
 ~~~xquery
 xf:extract-inner(
@@ -307,8 +301,6 @@ xf:if(
 
 Only nodes for which the chain of expressions evaluates to `true()`
 are passed through.
-
-TODO: need to do proper xpath expression evaluation (not used descendent)
 
 
 ~~~xquery
