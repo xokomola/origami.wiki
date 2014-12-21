@@ -1,20 +1,20 @@
 ## Simple extractor examples
 
-### `extract-1.xq`
+### extract-1.xq
 
 Demonstrates that `xf:extract` orders nodes in document order.
 
 See: <a
 href="https://github.com/xokomola/origami/blob/master/examples/extract-1.xq">source</a>
 
-### `extract-2.xq`
+### extract-2.xq
 
 Demonstrates that `xf:extract` returns no duplicates.
 
 See: <a
 href="https://github.com/xokomola/origami/blob/master/examples/extract-2.xq">source</a>
 
-### `extract-3.xq`
+### extract-3.xq
 
 Demonstrates that `xf:extract` returns only the outermost nodes matched by
 default. Use `xf:extract-inner` in case you want to select only the inner-most
@@ -45,16 +45,7 @@ href="https://github.com/xokomola/origami/blob/master/examples/identity.xq">sour
 
 ## A simple transformer - uppercase elements and attributes [TODO]
 
-TODO: there is a fundamental issue with this. Output is:
-
-~~~xquery
-<A x="10">
-  <b Y="20">
-    <C/>
-  </b>
-  <p/>
-</A>
-~~~
+Transforms all elements and attributes turning them into uppercase.
 
 See: <a 
 href="https://github.com/xokomola/origami/blob/master/examples/uppercase.xq">source</a>
