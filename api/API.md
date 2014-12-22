@@ -8,7 +8,7 @@ Origami templating.
 
 Requires Basex 8.0 20141221 or later.
 
-> <a name="ix_d1e761" href="#d1e761">xf:add-class</a>, <a name="ix_d1e585" href="#d1e585">xf:after</a>, <a name="ix_d1e622" href="#d1e622">xf:append</a>, <a name="ix_d1e1177" href="#d1e1177">xf:apply</a>, <a name="ix_d1e274" href="#d1e274">xf:at</a>, <a name="ix_d1e549" href="#d1e549">xf:before</a>, <a name="ix_d1e404" href="#d1e404">xf:content</a>, <a name="ix_d1e441" href="#d1e441">xf:content-if</a>, <a name="ix_d1e365" href="#d1e365">xf:do</a>, <a name="ix_d1e1000" href="#d1e1000">xf:element-transformer</a>, <a name="ix_d1e1015" href="#d1e1015">xf:environment</a>, <a name="ix_d1e1026" href="#d1e1026">xf:expr-environment</a>, <a name="ix_d1e145" href="#d1e145">xf:extract</a>, <a name="ix_d1e184" href="#d1e184">xf:extract-inner</a>, <a name="ix_d1e221" href="#d1e221">xf:extract-outer</a>, <a name="ix_d1e61" href="#d1e61">xf:fetch-html</a>, <a name="ix_d1e27" href="#d1e27">xf:html-resource</a>, <a name="ix_d1e326" href="#d1e326">xf:if</a>, <a name="ix_d1e257" href="#d1e257">xf:match</a>, <a name="ix_d1e78" href="#d1e78">xf:parse-html</a>, <a name="ix_d1e661" href="#d1e661">xf:prepend</a>, <a name="ix_d1e840" href="#d1e840">xf:remove-attr</a>, <a name="ix_d1e800" href="#d1e800">xf:remove-class</a>, <a name="ix_d1e477" href="#d1e477">xf:replace</a>, <a name="ix_d1e513" href="#d1e513">xf:replace-if</a>, <a name="ix_d1e1070" href="#d1e1070">xf:select</a>, <a name="ix_d1e1034" href="#d1e1034">xf:select-all</a>, <a name="ix_d1e725" href="#d1e725">xf:set-attr</a>, <a name="ix_d1e700" href="#d1e700">xf:text</a>, <a name="ix_d1e95" href="#d1e95">xf:transform</a>, <a name="ix_d1e915" href="#d1e915">xf:unwrap</a>, <a name="ix_d1e876" href="#d1e876">xf:wrap</a>, <a name="ix_d1e44" href="#d1e44">xf:xml-resource</a>, <a name="ix_d1e943" href="#d1e943">xf:xslt</a>
+> <a name="ix_d1e807" href="#d1e807">xf:add-class</a>, <a name="ix_d1e632" href="#d1e632">xf:after</a>, <a name="ix_d1e668" href="#d1e668">xf:append</a>, <a name="ix_d1e1224" href="#d1e1224">xf:apply</a>, <a name="ix_d1e320" href="#d1e320">xf:at</a>, <a name="ix_d1e595" href="#d1e595">xf:before</a>, <a name="ix_d1e451" href="#d1e451">xf:content</a>, <a name="ix_d1e487" href="#d1e487">xf:content-if</a>, <a name="ix_d1e411" href="#d1e411">xf:do</a>, <a name="ix_d1e1047" href="#d1e1047">xf:element-transformer</a>, <a name="ix_d1e1061" href="#d1e1061">xf:environment</a>, <a name="ix_d1e1072" href="#d1e1072">xf:expr-environment</a>, <a name="ix_d1e191" href="#d1e191">xf:extract</a>, <a name="ix_d1e231" href="#d1e231">xf:extract-inner</a>, <a name="ix_d1e267" href="#d1e267">xf:extract-outer</a>, <a name="ix_d1e61" href="#d1e61">xf:fetch-html</a>, <a name="ix_d1e27" href="#d1e27">xf:html-resource</a>, <a name="ix_d1e372" href="#d1e372">xf:if</a>, <a name="ix_d1e303" href="#d1e303">xf:match</a>, <a name="ix_d1e78" href="#d1e78">xf:parse-html</a>, <a name="ix_d1e707" href="#d1e707">xf:prepend</a>, <a name="ix_d1e886" href="#d1e886">xf:remove-attr</a>, <a name="ix_d1e847" href="#d1e847">xf:remove-class</a>, <a name="ix_d1e523" href="#d1e523">xf:replace</a>, <a name="ix_d1e559" href="#d1e559">xf:replace-if</a>, <a name="ix_d1e1116" href="#d1e1116">xf:select</a>, <a name="ix_d1e1080" href="#d1e1080">xf:select-all</a>, <a name="ix_d1e771" href="#d1e771">xf:set-attr</a>, <a name="ix_d1e95" href="#d1e95">xf:template</a>, <a name="ix_d1e746" href="#d1e746">xf:text</a>, <a name="ix_d1e141" href="#d1e141">xf:transform</a>, <a name="ix_d1e961" href="#d1e961">xf:unwrap</a>, <a name="ix_d1e922" href="#d1e922">xf:wrap</a>, <a name="ix_d1e44" href="#d1e44">xf:xml-resource</a>, <a name="ix_d1e989" href="#d1e989">xf:xslt</a>
 
 See: <a href="https://github.com/xokomola/origami/blob/master/core.xqm">source</a>
 
@@ -16,7 +16,7 @@ See: <a href="https://github.com/xokomola/origami/blob/master/core.xqm">source</
 
 ### core.xqm (0.4)<br/>http://xokomola.com/xquery/origami
 
-####  <a name="d1e761" href="#ix_d1e761">xf:add-class</a>
+####  <a name="d1e807" href="#ix_d1e807">xf:add-class</a>
 
 ~~~xquery
 xf:add-class(
@@ -38,7 +38,7 @@ Add one or more `$names` to the class attribute of `$element`.
 If it doesn't exist it is added.
 
 
-####  <a name="d1e585" href="#ix_d1e585">xf:after</a>
+####  <a name="d1e632" href="#ix_d1e632">xf:after</a>
 
 ~~~xquery
 xf:after(
@@ -56,7 +56,7 @@ xf:after(
   as node()*
 ~~~
 
-####  <a name="d1e622" href="#ix_d1e622">xf:append</a>
+####  <a name="d1e668" href="#ix_d1e668">xf:append</a>
 
 ~~~xquery
 xf:append(
@@ -77,7 +77,7 @@ xf:append(
 Inserts nodes as last child, after the current content.
 
 
-####  <a name="d1e1177" href="#ix_d1e1177">xf:apply</a>
+####  <a name="d1e1224" href="#ix_d1e1224">xf:apply</a>
 
 ~~~xquery
 xf:apply(
@@ -88,7 +88,7 @@ xf:apply(
 Apply to be used from within templates.
 
 
-####  <a name="d1e274" href="#ix_d1e274">xf:at</a>
+####  <a name="d1e320" href="#ix_d1e320">xf:at</a>
 
 ~~~xquery
 xf:at(
@@ -106,7 +106,7 @@ xf:at(
 Execute a chain of node selectors.
 
 
-####  <a name="d1e549" href="#ix_d1e549">xf:before</a>
+####  <a name="d1e595" href="#ix_d1e595">xf:before</a>
 
 ~~~xquery
 xf:before(
@@ -124,7 +124,7 @@ xf:before(
   as node()*
 ~~~
 
-####  <a name="d1e404" href="#ix_d1e404">xf:content</a>
+####  <a name="d1e451" href="#ix_d1e451">xf:content</a>
 
 ~~~xquery
 xf:content(
@@ -142,7 +142,7 @@ xf:content(
   as element()?
 ~~~
 
-####  <a name="d1e441" href="#ix_d1e441">xf:content-if</a>
+####  <a name="d1e487" href="#ix_d1e487">xf:content-if</a>
 
 ~~~xquery
 xf:content-if(
@@ -161,7 +161,7 @@ xf:content-if(
   as element()?
 ~~~
 
-####  <a name="d1e365" href="#ix_d1e365">xf:do</a>
+####  <a name="d1e411" href="#ix_d1e411">xf:do</a>
 
 ~~~xquery
 xf:do(
@@ -182,7 +182,7 @@ xf:do(
 Execute a chain of node transformers.
 
 
-####  <a name="d1e1000" href="#ix_d1e1000">xf:element-transformer</a>
+####  <a name="d1e1047" href="#ix_d1e1047">xf:element-transformer</a>
 
 ~~~xquery
 xf:element-transformer(
@@ -190,7 +190,7 @@ xf:element-transformer(
   as function(*)
 ~~~
 
-####  <a name="d1e1015" href="#ix_d1e1015">xf:environment</a>
+####  <a name="d1e1061" href="#ix_d1e1061">xf:environment</a>
 
 ~~~xquery
 xf:environment() as map(*)
@@ -203,13 +203,13 @@ It also sets up a helper function $in to enable proper checks on tokenized
 (space-delimited) attribute values such as @class.
 
 
-####  <a name="d1e1026" href="#ix_d1e1026">xf:expr-environment</a>
+####  <a name="d1e1072" href="#ix_d1e1072">xf:expr-environment</a>
 
 ~~~xquery
 xf:expr-environment() as map(*)
 ~~~
 
-####  <a name="d1e145" href="#ix_d1e145">xf:extract</a>
+####  <a name="d1e191" href="#ix_d1e191">xf:extract</a>
 
 ~~~xquery
 xf:extract(
@@ -231,7 +231,7 @@ xf:extract(
 Extracts nodes from input, using the specified selectors.
 
 
-####  <a name="d1e184" href="#ix_d1e184">xf:extract-inner</a>
+####  <a name="d1e231" href="#ix_d1e231">xf:extract-inner</a>
 
 ~~~xquery
 xf:extract-inner(
@@ -250,7 +250,7 @@ xf:extract-inner(
   as node()*
 ~~~
 
-####  <a name="d1e221" href="#ix_d1e221">xf:extract-outer</a>
+####  <a name="d1e267" href="#ix_d1e267">xf:extract-outer</a>
 
 ~~~xquery
 xf:extract-outer(
@@ -291,7 +291,7 @@ xf:html-resource(
 Load an HTML resource.
 
 
-####  <a name="d1e326" href="#ix_d1e326">xf:if</a>
+####  <a name="d1e372" href="#ix_d1e372">xf:if</a>
 
 ~~~xquery
 xf:if(
@@ -314,7 +314,7 @@ Filter nodes based on evaluating a chain of expressions, letting only
 those nodes through for which it returns `true()`.
 
 
-####  <a name="d1e257" href="#ix_d1e257">xf:match</a>
+####  <a name="d1e303" href="#ix_d1e303">xf:match</a>
 
 ~~~xquery
 xf:match(
@@ -341,7 +341,7 @@ xf:parse-html(
 Parse HTML from a filesystem path.
 
 
-####  <a name="d1e661" href="#ix_d1e661">xf:prepend</a>
+####  <a name="d1e707" href="#ix_d1e707">xf:prepend</a>
 
 ~~~xquery
 xf:prepend(
@@ -362,7 +362,7 @@ xf:prepend(
 Inserts nodes as last child, after the current content.
 
 
-####  <a name="d1e840" href="#ix_d1e840">xf:remove-attr</a>
+####  <a name="d1e886" href="#ix_d1e886">xf:remove-attr</a>
 
 ~~~xquery
 xf:remove-attr(
@@ -380,7 +380,7 @@ xf:remove-attr(
   as node()*
 ~~~
 
-####  <a name="d1e800" href="#ix_d1e800">xf:remove-class</a>
+####  <a name="d1e847" href="#ix_d1e847">xf:remove-class</a>
 
 ~~~xquery
 xf:remove-class(
@@ -405,7 +405,7 @@ If the class attribute is empty after removing names it will be removed
 from the element.
 
 
-####  <a name="d1e477" href="#ix_d1e477">xf:replace</a>
+####  <a name="d1e523" href="#ix_d1e523">xf:replace</a>
 
 ~~~xquery
 xf:replace(
@@ -423,7 +423,7 @@ xf:replace(
   as node()*
 ~~~
 
-####  <a name="d1e513" href="#ix_d1e513">xf:replace-if</a>
+####  <a name="d1e559" href="#ix_d1e559">xf:replace-if</a>
 
 ~~~xquery
 xf:replace-if(
@@ -442,7 +442,7 @@ xf:replace-if(
   as node()*
 ~~~
 
-####  <a name="d1e1070" href="#ix_d1e1070">xf:select</a>
+####  <a name="d1e1116" href="#ix_d1e1116">xf:select</a>
 
 ~~~xquery
 xf:select(
@@ -457,7 +457,7 @@ xf:select(
   as function(node()*) as node()*
 ~~~
 
-####  <a name="d1e1034" href="#ix_d1e1034">xf:select-all</a>
+####  <a name="d1e1080" href="#ix_d1e1080">xf:select-all</a>
 
 ~~~xquery
 xf:select-all(
@@ -475,7 +475,7 @@ xf:select-all(
   as function(node()*) as node()*
 ~~~
 
-####  <a name="d1e725" href="#ix_d1e725">xf:set-attr</a>
+####  <a name="d1e771" href="#ix_d1e771">xf:set-attr</a>
 
 ~~~xquery
 xf:set-attr(
@@ -493,7 +493,27 @@ xf:set-attr(
   as node()*
 ~~~
 
-####  <a name="d1e700" href="#ix_d1e700">xf:text</a>
+####  <a name="d1e95" href="#ix_d1e95">xf:template</a>
+
+~~~xquery
+xf:template(
+  $template as node(),
+  $selector as array(*)?,
+  $model as item()*)
+  as function(*)
+~~~
+
+Returns a template.
+
+
+~~~xquery
+xf:template(
+  $template as node(),
+  $model as item()*)
+  as function() as node()*
+~~~
+
+####  <a name="d1e746" href="#ix_d1e746">xf:text</a>
 
 ~~~xquery
 xf:text() as function(node()*) as node()*
@@ -509,7 +529,7 @@ xf:text(
   as text()?
 ~~~
 
-####  <a name="d1e95" href="#ix_d1e95">xf:transform</a>
+####  <a name="d1e141" href="#ix_d1e141">xf:transform</a>
 
 ~~~xquery
 xf:transform(
@@ -537,7 +557,7 @@ xf:transform() as item()*
 Identity transformer.
 
 
-####  <a name="d1e915" href="#ix_d1e915">xf:unwrap</a>
+####  <a name="d1e961" href="#ix_d1e961">xf:unwrap</a>
 
 ~~~xquery
 xf:unwrap() as function(node()*) as node()*
@@ -559,7 +579,7 @@ xf:unwrap(
 Unwraps all nodes that are elements.
 
 
-####  <a name="d1e876" href="#ix_d1e876">xf:wrap</a>
+####  <a name="d1e922" href="#ix_d1e922">xf:wrap</a>
 
 ~~~xquery
 xf:wrap(
@@ -594,7 +614,7 @@ xf:xml-resource(
 Load an XML resource.
 
 
-####  <a name="d1e943" href="#ix_d1e943">xf:xslt</a>
+####  <a name="d1e989" href="#ix_d1e989">xf:xslt</a>
 
 ~~~xquery
 xf:xslt(
