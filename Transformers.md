@@ -30,8 +30,8 @@ An element selector is the name of an element or `*`. An attribute selector
 starts with a `@` followed by the name of an attribute or `*`.
 
 ~~~xquery
-declare variable $ul-tpl := xf:template('list', ul#1);
-declare variable $li-tpl := xf:template('item', li#1);
+declare variable $ul-tpl := xf:match(['list', ul#1]);
+declare variable $li-tpl := xf:match(['item', li#1]);
 ~~~
 
 A template is a map that contains a selector function and a node transformation
@@ -41,7 +41,7 @@ function.
 $ul-tpl
   
 => map {
-    'match': xf:matches(?,'list'),
+    'select': <fn that selects the nodes>,
     'fn': function ($list as element(list)) { ... }
    }
 ~~~
@@ -50,15 +50,15 @@ Supply custom match functions by passing a boolean function as the first argumen
 
 ~~~xquery
 declare variable $cust-match := 
-  xf:template(
-    function($n) { exists($n/@x) }, ul(?));
+  xf:match([
+    function($n) { exists($n/@x) }, ul(?)]);
 ~~~
 
 Supply a literal result fragment as the second argument.
 
 ~~~xquery
 declare variable $lit-result := 
-  xf:template('*', <foo/>);
+  xf:match(['*', <foo/>]);
 ~~~
 
 ## Transformers
@@ -67,7 +67,7 @@ To create a transformer use the `xf:transform` function and pass it a sequence o
 templates.
 
 ~~~xquery
-declare variable $xformer := xf:transform(($ul-tpl, $li-tpl));
+declare variable $xformer := xf:transform((['list', ul#1], ['item', li#1]));
 ~~~
 
 A transformer is a function with a single node sequence argument that returns
@@ -93,23 +93,16 @@ as node transformers.
 declare variable $xformer :=
   xf:transform((
     
-      xf:template('list', 
+      ['list', 
         function ($list as element(list)) { 
           <ul>{ xf:apply($list/node()) }</ul> 
-        }),
+        }],
           
-      xf:template('item',
+      ['item',
         function ($item as element(item)) { 
           <li>{ xf:apply($item/node()) }</li>
-        })        
+        }]        
   ));
-~~~
-
-As a shortcut you can provide both the transformation templates and the
-input nodes in one call to `xf:xform`.
-
-~~~xquery
-xf:transform(xf:template('x', <y/>), <x/>)
 ~~~
 
 Contrary to XSLT transformations a transformer will act like an identity
@@ -122,7 +115,7 @@ To remove nodes create a template that matches these nodes but instead of a node
 transformation function provide an empty sequence as the second argument.
 
 ~~~xquery
-declare variable $remove-x := xf:template('x', ());
+declare variable $remove-x := xf:match(['x', ()]);
 ~~~
 
 ## Transformer gotchas

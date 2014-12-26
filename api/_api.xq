@@ -8,7 +8,6 @@ let $resources :=
   <resources base="file:///Users/marcvangrootel/data/basex/webapp/origami">
     <selectors>
       <include select="*.xqm"/>
-      <include select="**/*.xqm"/>
       <exclude select="test/*.xqm"/>
       <exclude select="test/**/*.xqm"/>
     </selectors>

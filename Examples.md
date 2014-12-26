@@ -64,4 +64,21 @@ href="https://github.com/xokomola/origami/blob/master/examples/coupland-original
 example<a/> of the original code. This runs at light-speed compared to my
 Origami example.
 
+
+## HTML Templating example
+
+An HTML view template composed from different HTML templates.
+[Example][origami-3] described in more detail on my blog.
+
+### Standalone: nolen.xq
+
+See: <a href="https://github.com/xokomola/origami/blob/master/examples/nolen.xq">source</a>
+
+### Using RESTXQ: nolen_rest.xqm
+
+See: <a href="https://github.com/xokomola/origami/blob/master/examples/nolen_rest.xqm">source</a>
+
+
+[origami-3]: http://xokomola.com/2014/12/23/xquery-origami-3.html
 [nolen-scrape]: https://github.com/swannodette/enlive-tutorial/#your-third-scrape--the-new-york-times
+ 

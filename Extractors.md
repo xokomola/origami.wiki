@@ -1,10 +1,10 @@
 ## Selectors
 
-To create a selector use the `xf:select` function and pass it a sequence of
-selectors. Selectors are used to build up Extractor functions.
+To create a selector use the `xf:at` function and pass it an array that
+specifies the selector.
 
 ~~~xquery
-declare variable $li := xf:select('li');
+declare variable $li := xf:at(['li']);
 ~~~
 
 A selector is a function that when applied to a node sequence will return
@@ -40,8 +40,10 @@ function (node()*) as node()*
 This means you can pass any function that complies with this signature. The above
 example could have been written as:
 
+TODO: TEST
+
 ~~~xquery
-declare variable $li := xf:select(
+declare variable $li := xf:at(
     function ($nodes) {
         $nodes//li
     });
@@ -54,7 +56,7 @@ Two such selector functions are `xf:wrap` and `xf:unwrap`. Suppose we want
 to change the returned `li` elements into `list-item` elements.
 
 ~~~xquery
-declare variable $li := xf:select(('li', xf:unwrap(), xf:wrap(<list-item/>)))
+declare variable $li := xf:at(['li', xf:unwrap(), xf:wrap(<list-item/>)])
 ~~~
 
 This will remove the `li` element and wrap it's contents in `list-item`
@@ -88,9 +90,9 @@ outermost nodes and return them in document order.
 ~~~xquery
 declare variable $xtract :=
   xf:extract((
-    xf:select('li[@id="last"]'), 
-    xf:select('li'),
-    xf:select('li[@id="first"]')));
+    ['li[@id="last"]'], 
+    ['li'],
+    ['li[@id="first"]']));
 ~~~
 
 An extractor is a function with a single node sequence argument that returns
@@ -117,9 +119,9 @@ $xtract(
 For convenience there are two functions for loading and parsing
 HTML via BaseX's `html:parse` function.
 
-To load HTML from the web use `xf:fetch-html` with a URL.
+To load HTML from the web use `xf:html-resource` with a URL or a path.
 
-To load HTML from the filesystem use `xf:parse-html` with a path.
+In case you need to work with XML documents use `xf:xml-resource`.
 
 
 
