@@ -1,3 +1,5 @@
+xquery version "3.0";
+
 import module namespace i = 'http://xokomola.com/xquery/common/inspect'
     at '/Users/marcvangrootel/data/basex/webapp/common/inspect.xqm'; 
 
