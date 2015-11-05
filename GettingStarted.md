@@ -14,13 +14,9 @@ Of course, you can also download and assemble all the parts yourself but these r
 git clone https://github.com/xokomola/origami-app.git
 cd origami-app/webapp
 git clone https://github.com/xokomola/origami.git
-cd origami
-git checkout unstable
-cd ../..
+cd ..
 gradlew gui
 ```
-
-The `checkout unstable` is only necessary until I've made Origami 0.6 an official release.
 
 To run all tests
 
@@ -34,9 +30,7 @@ gradlew xqtest
 git clone https://github.com/theapsgroup/basex-gradle-starter.git xqapp
 cd xqapp/basex/webapp
 git clone https://github.com/xokomola/origami.git
-cd origami
-git checkout unstable
-cd ../../..
+cd ../..
 gradlew httpstart
 open http://localhost:8984/
 ```
