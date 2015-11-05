@@ -1,5 +1,7 @@
 ## Simple extractor examples
 
+> These must be revised for 0.6
+
 ### extract-1.xq
 
 Demonstrates that `xf:extract` orders nodes in document order.

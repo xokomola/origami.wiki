@@ -7,7 +7,7 @@ import module namespace res = 'http://theapsgroup.com/locstudio/resources'
     at '/Users/marcvangrootel/data/basex/webapp/locstudio/resources.xqm';
 
 let $resources := 
-  <resources base="file:///Users/marcvangrootel/data/basex/webapp/origami">
+  <resources base="file:///Users/marcvangrootel/data/origami-webapp/webapp/origami">
     <selectors>
       <include select="*.xqm"/>
       <exclude select="test/*.xqm"/>
@@ -19,7 +19,7 @@ let $options := map {
   'output-file': 'API.md',
   'format': 'md',
   'github-url': 'https://github.com/xokomola/origami',
-  'code-base': 'file:///Users/marcvangrootel/data/basex/webapp/origami',
+  'code-base': 'file:///Users/marcvangrootel/data/origami-webapp/webapp/origami',
   'home': 'Home'
 }
 return

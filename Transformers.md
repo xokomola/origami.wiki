@@ -1,5 +1,7 @@
 ## Node transformers
 
+> TODO: revise for 0.6
+
 A node transformation function has a single node argument and returns the
 transformed node.
 
