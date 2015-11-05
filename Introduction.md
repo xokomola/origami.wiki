@@ -35,7 +35,7 @@ Because of it's simplicity Mu documents are easy to write by hand. They are pure
 
 ```
 declare variable $xml := 
-  <p>Hello, <span class="name">Origami</span>!</p>
+  <p>Hello, <span class="name">Origami</span>!</p>;
 ```
 
 We can convert this XML fragment to a Mu data structure using the `o:doc` function.
@@ -377,55 +377,5 @@ Running this code will give you the following.
   </body>
 </html>
 ```
-
-
-## A note about performance
-
-When you are keen on performance you might think that building and rendering templates using these builders will be quite slow (due to the XSLT stage). And you are right. If every time a page is requested the whole template is completely rebuild than that is pretty wasteful and not efficient.
-
-However, this can be made faster (at least, I guess, in most XQuery engines). It's a matter of doing as much as possible in compile time instead of at run time or taking advantage of caching features of your XQuery engine.
-
-In this case, for BaseX, the only thing I changed was this line:
-
-Slow:
-
-```
-let $template := 
-```
-
-Fast:
-
-```
-declare variable $template := 
-```
-
-From inside the GUI (hoping that this is more similar to a running web server than running the query from the command-line).
-
-`groceries-slow.xq`:
-
-- Parsing: 16.23 ms
-- Compiling: 9.93 ms
-- Evaluating: 23.99 ms
-- Printing: 0.02 ms
-- Total Time: 50.18 ms
-
-`groceries-fast.xq`:
-
-- Parsing: 16.19 ms
-- Compiling: 25.9 ms
-- Evaluating: 2.69 ms
-- Printing: 0.02 ms
-- Total Time: 44.81 ms
-
-The query plans show that the slow version re-builds the template for each query and thus spends a lot of time doing work that could be have been done only once.
-
-If we add up the compilation and evaluation time the difference is insignificant. But if we look only at evaluation time the difference is dramatic. The fast version is almost 10 times faster (2.7ms versus 24ms). If the XQuery engine can cache the compiled query it will be a lot faster with subsequent queries.
-
-Of course this is very informal and I would certainly advise you to experiment and verify this in a web application by looking at the page load times in order to make any claims about performance.
-
-For some use cases the performance of the templates is insignificant compared to all other processing that is done. It all depends.
-
-
-
 
 
