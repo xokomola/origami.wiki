@@ -12,6 +12,7 @@ But first I have to introduce the concept of mu-nodes. XML as a simple, generic 
 
 * [Concepts](Concepts)
 * [Getting started](GettingStarted)
+* [Introduction](Introduction)
 * [Mu documents](Mu)
 * [Builders](Builders)
 * [Node Transformers](Transformers)
