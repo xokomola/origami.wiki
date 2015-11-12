@@ -194,6 +194,38 @@ return
   o:xml(o:apply($ex:template, $data))
 ```
 
+This is the final result
+
+```html
+    <html>
+      <head>
+        <title>Base Template</title>
+        <link href="main.css" rel="stylesheet" type="text/css"/>
+      </head>
+      <body>
+        <div id="header">Header text</div>
+        <div id="main">
+          <div class="article">
+            <div class="desc">Article 1</div>
+            <div class="price">9.99</div>
+          </div>
+          <div class="article">
+            <div class="desc">Article 2</div>
+            <div class="price">10.99</div>
+          </div>
+          <div class="article">
+            <div class="desc">Article 3</div>
+            <div class="price">12.99</div>
+          </div>
+          <div class="article">
+            <div class="desc">Article 4</div>
+            <div class="price">4.99</div>
+          </div>
+        </div>
+        <div id="footer">Footer text</div>
+      </body>
+    </html>
+```
 ## Simpler builders
 
 Although the builders shown so far are quite powerful, sometimes, for
@@ -206,7 +238,7 @@ for extracting nodes from nested structures.
 ```
 o:builder(
     map {
-      'p': function($node,$data) { o:copy($node) },
+      'p': o:copy(),
       'div@class': (),
       'hr': (),
     }
