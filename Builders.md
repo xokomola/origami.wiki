@@ -24,7 +24,7 @@ also be useful, for example, when building a scraper. A scraper takes
 a document and extracts the parts that are interesting for us. We may
 want to process them further, display the content differently etc.
 
-```xquery
+~~~xquery
 declare $ex:html :=
   <html>
     <head>
@@ -72,16 +72,16 @@ declare $ex:html :=
         <div id="footer">More info</div>
     </body>
   </html>;
-```
+~~~
 
 When constructing a builder that extracts, or scrapes, data from this
 page you can use regular XPath selectors. The builder function takes a
 sequence of arrays of which the first item is an XPath selector. The
 rest of the array determines if nodes are copied or deleted.
 
-```xquery
+~~~~xquery
 o:builder(array(*)+)
-```
+~~~~
 
 Each array in the sequence of arrays defines the starting point for
 extracting nodes. Nested arrays will operate only within the context
@@ -89,14 +89,14 @@ of the parent selector.
 
 To extract the whole HTML document.
 
-```xquery
+~~~~xquery
 o:builder(['html'])
-```
+~~~~
 
 To remove the css link from the head use the empty sequence as the
 second item in the array with the link XPath selector.
 
-```xquery
+~~~~xquery
 o:builder(
     ['html',
         ['head',
@@ -104,11 +104,11 @@ o:builder(
         ]
     ]
 )
-```
+~~~~
 
 To extract only the article div's but removing the images.
 
-```xquery
+~~~~xquery
 declare variable $ex:extractor :=
     o:builder(
         ['div[@class="article"]',
@@ -117,16 +117,16 @@ declare variable $ex:extractor :=
             ['div[@class="price"]']
         ]
     );
-```
+~~~~
 
 We'll create a function that returns the article divs.
 
-```xquery
+~~~~xquery
 declare function ex:extract-articles()
 {
 	o:doc($ex:html, $ex:extractor)
 };
-```
+~~~~
 
 In the next few sections we'll use this data and insert it into a
 template.
@@ -141,7 +141,7 @@ to use this HTML as a template for generating web pages.
 
 Assume the following HTML document is availabe as the variable `$html`.
 
-```xquery
+~~~~xquery
 declare variable $ex:template :=
   <html>
     <head>
@@ -160,11 +160,11 @@ declare variable $ex:template :=
         </div>
     </body>
   </html>;
-```
+~~~~
 
 Let's define a builder that attaches handlers to each of the three divs.
 
-```xquery
+~~~~xquery
 declare function ex:build-template()
 {
   let $builder :=
@@ -176,27 +176,27 @@ declare function ex:build-template()
   return
     o:doc($ex:template, $builder)
 };
-```
+~~~~
 
 The `main` div adds an anonymous function that 'picks' up the template
 data as `$d` and the handler body inserts this data into the div node.
-The other two handlers can remain simple node transformers (these return
-a handler function that modifies the template div node.
+The other two handlers can remain simple node transformers (these
+return a handler function that modifies the template div node.
 
-Finally we take the scraped data from the first example and insert it as
-data into the built template.
+Finally we take the scraped data from the first example and insert it
+as data into the built template.
 
-```xquery
+~~~xquery
 declare variable $ex:template := ex:build-template()
 
 let $data := ex:extract-articles()
 return
   o:xml(o:apply($ex:template, $data))
-```
+~~~
 
 This is the final result
 
-```html
+~~~html
     <html>
       <head>
         <title>Base Template</title>
@@ -225,7 +225,8 @@ This is the final result
         <div id="footer">Footer text</div>
       </body>
     </html>
-```
+~~~~
+
 ## Simpler builders
 
 Although the builders shown so far are quite powerful, sometimes, for
@@ -235,7 +236,7 @@ handlers to a few nodes or attributes.
 These builders are more suited for attaching handlers to nodes, less
 for extracting nodes from nested structures.
 
-```
+~~~~
 o:builder(
     map {
       'p': o:copy(),
@@ -243,7 +244,8 @@ o:builder(
       'hr': (),
     }
 )
-```
+~~~~
+
 ## Handling name conversions
 
 Builders also are the objects used when translating XML names to

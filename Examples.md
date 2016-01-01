@@ -18,9 +18,10 @@ href="https://github.com/xokomola/origami/blob/master/examples/extract-2.xq">sou
 
 ### extract-3.xq
 
-Demonstrates that `xf:extract` returns only the outermost nodes matched by
-default. Use `xf:extract-inner` in case you want to select only the inner-most
-nodes matched. The default is also available as `xf:extract-outer`.
+Demonstrates that `xf:extract` returns only the outermost nodes
+matched by default. Use `xf:extract-inner` in case you want to select
+only the inner-most nodes matched. The default is also available as
+`xf:extract-outer`.
 
 See: <a
 href="https://github.com/xokomola/origami/blob/master/examples/extract-3.xq">source</a>
@@ -34,8 +35,8 @@ href="https://github.com/xokomola/origami/blob/master/examples/code-samples.xq">
 
 ## Screen scraping - The New York Times
 
-Pick out news stories from the homepage of the New York Times. Based on an
-[example][nolen-scrape] in an Enlive tutorial by David Nolen.
+Pick out news stories from the homepage of the New York Times. Based
+on an [example][nolen-scrape] in an Enlive tutorial by David Nolen.
 
 See: <a
 href="https://github.com/xokomola/origami/blob/master/examples/ny-times.xq">source</a>
@@ -54,17 +55,17 @@ href="https://github.com/xokomola/origami/blob/master/examples/uppercase.xq">sou
 
 ## XQuery transformation example from wikibooks
 
-An XSLT-like transformation example. Note that the performance is abysmal. No doubt it
-can be improved but it does show that this type of transformation is not very well
-suited for Origami.
+An XSLT-like transformation example. Note that the performance is
+abysmal. No doubt it can be improved but it does show that this type
+of transformation is not very well suited for Origami.
 
 See: <a
 href="https://github.com/xokomola/origami/blob/master/examples/coupland.xq">source</a>
 
 For comparison a <a
 href="https://github.com/xokomola/origami/blob/master/examples/coupland-original.xq">working
-example<a/> of the original code. This runs at light-speed compared to my
-Origami example.
+example<a/> of the original code. This runs at light-speed compared to
+my Origami example.
 
 
 ## HTML Templating example
