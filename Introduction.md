@@ -12,7 +12,8 @@ introduction to the library.
 Topics:
 
 - The Mu datastructure
-- Templates as pure code
+- Pure code templates
+- Mu pipelines
 - Document builders
 - Node transformers
 - Template builders
@@ -155,13 +156,197 @@ list(('Apples', 'Bananas', 'Pears'))
 
 In a language like XQuery a lot of the infrastructure is geared
 towards queries on XML nodes. A lot of the power of XPath cannot be
-used for querying Mu data structures. However, it's easy to combine
-them.
+used for querying Mu data structures. But it's easy to mix the two
+approaches.  Origami is aimed at algorithmic manipulation of documents
+for the purpose, mainly, of templating.
 
 This example shows that you can implement a familiar templating style
 using the Mu data structure. It makes your code read less like a weird
 blend between XML markup and code. It's also the style that is
 probably easiest to introduce in your code.
+
+## Mu pipelines
+
+Let's look at three different examples for generating an HTML list
+from a simple XML list structure. This is a simple transformation
+which amounts to little else than renaming a few elements. These
+examples will show how to build little Mu pipeline functions for
+modifying Mu documents.
+
+~~~~xquery
+declare variable $local:xml :=
+	<list>
+		<item>A</item>
+		<item>B</item>
+		<item>C</item>
+	</list>;
+~~~~
+
+~~~~xquery
+declare function x:ul($list as element(list))
+as element(ul)
+{
+    ['ul',
+        o:doc($list)
+        => o:unwrap()
+        => for-each(o:rename('li'))
+    ] => o:xml()
+};
+~~~~
+
+~~~~xquery
+$local:xml => x:ul()
+~~~~
+
+~~~~html
+<ul>
+  <li>A</li>
+  <li>B</li>
+  <li>C</li>
+</ul>
+~~~~
+
+In this case the function accepts XML nodes and also produces XML
+nodes. When building larger applications you may choose to transform
+the documents or data to Mu and then let the individual pipelines work
+on the Mu documents. This way you can take advantage of many of the
+other Mu node transformer functions and only do the serialization from
+and to XML at the beginning and end of the processing.
+
+The above example would then look like this.
+
+~~~~xquery
+declare function x:ul($list as array(*))
+as array(*)
+{
+    ['ul',
+        $list
+        => o:unwrap()
+        => for-each(o:rename('li'))
+    ]
+};
+~~~~
+
+~~~~xquery
+o:doc($local:xml) => x:ul() => o:xml()
+~~~~
+
+I am using the arrow operator as a handy syntactic device to make the
+code look more like a pipeline through which Mu nodes flow.
+
+The previous example is a bit contrived and there is a much more
+succinct way of describing such transformations. We can describe the
+transformation rules in a map.
+
+~~~~xquery
+declare function x:ul-xf($list as element(list))
+as element(ul)
+{
+    o:doc(
+        $list, 
+        map { 
+            'list': o:rename('ul'),
+            'item': o:rename('li')
+        }
+    ) => o:apply() => o:xml()
+};
+~~~~
+
+The map contains two entries or rules. The first handles a `list`
+elements and the second handles all `item` elements. The rule entry
+values are functions that are returned by calling `o:rename#1`. It's
+not unsimilar to an XSLT stylesheet with two match templates.
+
+After the `o:doc` call that handles the transformation there is now an
+`o:apply` call. What does that do? The `o:doc` call transforms a
+document (Mu or XML) using the rules in the map provided as it's
+second argument. This will transformation will attach the `o:rename`
+handlers to each of the matching nodes but it will not evaluate them
+yet. This so we can store the the result of the `o:doc` call and
+re-use it over and over as a template. To invoke the handlers and
+effect the actual renaming of nodes you need to call `o:apply`.
+
+Using a map for defining a transformation suffices for simple examples
+but this does not allow using real XPath. To define more complex
+transforms use an array with, possibly nested, rules. This will build
+and use an XSLT transform in the background and allows you to use real
+XPath expressions to match nodes.
+
+~~~~xquery
+declare function x:ul-xslt($list as element(list))
+as element(ul)
+{
+    o:doc(
+        $list,
+        ['list', o:rename('ul'),
+            ['item', o:rename('li')]
+        ]
+    ) => o:apply() => o:xml()
+};
+~~~~
+
+This example is the same as the previous but it defines rules using
+arrays. These can be nested in order to contain the node matching
+within specific area of a document.
+
+As this type of transformation uses XSLT (1.0) in the background it is
+a lot slower then the former examples. However, this type of transform
+is intended to be used at compile time to prepare templates. The data
+structure returned (with handlers attached to the matched nodes) can
+then be used many times at run-time (of course this depends on the
+XQuery engine used and if it can re-use compiled expressions).
+
+As this is using proper XPath we can do things that we cannot do with
+a map based transformer.
+
+~~~~xquery
+declare function x:ul-xslt2($list as element(list))
+{
+    o:doc(
+        $list,
+        ['list', o:rename('ul'),
+            ['item', o:rename('li')],
+            ['item[1]', o:comp((o:rename('li'),o:insert('replaced')))]
+        ]
+    ) => o:apply() => o:xml()
+};
+~~~~
+
+The result of this function will be the following HTML list.
+
+~~~~html
+<ul>
+	<li>replaced</li>
+    <li>B</li>
+    <li>C</li>
+</ul>
+~~~~
+
+The handler for the first `item` node is special as it uses `o:comp`
+to create a handler function by composing a rename followed by an
+insert. This is a more functional approach but is otherwise identical
+to using an anonymous function (or even a named function if you want
+to re-use it in different places).
+
+~~~~xquery
+declare function x:ul-xslt2($list as element(list))
+{
+    o:doc(
+        $list,
+        ['list', o:rename('ul'),
+            ['item', o:rename('li')],
+            ['item[1]', function($n) {
+				$n
+				=> o:rename('li')
+				=> o:insert('replaced')
+			}]
+        ]
+    ) => o:apply() => o:xml()
+};
+~~~~
+
+This would achieve exactly the same the difference being more a matter
+of style.
 
 ## Document builders
 
@@ -211,17 +396,17 @@ declare variable $html :=
 
 Extract only the table as-is.
 
-```
+~~~~xquery
 o:xml(o:doc($html, ['table']))
-```
+~~~~
 
 Take the table but remove all attributes by using a nested rule inside
 the `table` rule. This nested rule matches on all attributes and snips
 them (using `()`).
 
-```
+~~~~xquery
 o:xml(o:doc($html, ['table', ['@*', ()]]))
-```
+~~~~
 
 Say, we want to extract all indidual cells but we also want to remove
 inline markup from these cells. I've added indentation to see the

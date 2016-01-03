@@ -24,7 +24,7 @@ simple, generic data structure. A kind of micro-XML.
 
 * [Concepts](Concepts)
 * [Getting started](GettingStarted)
-* [Introduction](Introduction)
+* [Tutorial](Tutorial)
 * [Mu documents](Mu)
 * [Builders](Builders)
 * [Node Transformers](Transformers)

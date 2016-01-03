@@ -4,9 +4,9 @@ Back: [[Home]]
 
 ### <a name="d1e8"/>origami.xqm<br/>http://xokomola.com/xquery/origami
 
-Origami - a micro-templating library for XQuery 3.1
+Origami - micro-templating library for XQuery 3.1
 
-> <a name="ix_d1e2236" href="#d1e2236">o:add-class</a>, <a name="ix_d1e1987" href="#d1e1987">o:after</a>, <a name="ix_d1e1057" href="#d1e1057">o:apply</a>, <a name="ix_d1e1148" href="#d1e1148">o:apply-attributes</a>, <a name="ix_d1e1128" href="#d1e1128">o:apply-element</a>, <a name="ix_d1e1195" href="#d1e1195">o:apply-handler</a>, <a name="ix_d1e1114" href="#d1e1114">o:apply-rules</a>, <a name="ix_d1e1009" href="#d1e1009">o:attributes</a>, <a name="ix_d1e1023" href="#d1e1023">o:attrs</a>, <a name="ix_d1e1948" href="#d1e1948">o:before</a>, <a name="ix_d1e565" href="#d1e565">o:bind-handlers-to-node</a>, <a name="ix_d1e601" href="#d1e601">o:builder</a>, <a name="ix_d1e992" href="#d1e992">o:children</a>, <a name="ix_d1e1735" href="#d1e1735">o:choose</a>, <a name="ix_d1e1923" href="#d1e1923">o:copy</a>, <a name="ix_d1e2609" href="#d1e2609">o:default-ns-builder</a>, <a name="ix_d1e1219" href="#d1e1219">o:do</a>, <a name="ix_d1e438" href="#d1e438">o:doc</a>, <a name="ix_d1e2675" href="#d1e2675">o:doc-repr</a>, <a name="ix_d1e1366" href="#d1e1366">o:filter</a>, <a name="ix_d1e1564" href="#d1e1564">o:handler</a>, <a name="ix_d1e1550" href="#d1e1550">o:has-handler</a>, <a name="ix_d1e949" href="#d1e949">o:head</a>, <a name="ix_d1e2417" href="#d1e2417">o:html-resolver</a>, <a name="ix_d1e1236" href="#d1e1236">o:identity</a>, <a name="ix_d1e1781" href="#d1e1781">o:insert</a>, <a name="ix_d1e2026" href="#d1e2026">o:insert-after</a>, <a name="ix_d1e2065" href="#d1e2065">o:insert-before</a>, <a name="ix_d1e1167" href="#d1e1167">o:is-element</a>, <a name="ix_d1e1181" href="#d1e1181">o:is-element-or-handler</a>, <a name="ix_d1e1536" href="#d1e1536">o:is-handler</a>, <a name="ix_d1e889" href="#d1e889">o:json</a>, <a name="ix_d1e1333" href="#d1e1333">o:map</a>, <a name="ix_d1e2568" href="#d1e2568">o:ns-builder</a>, <a name="ix_d1e2543" href="#d1e2543">o:ns-default-map</a>, <a name="ix_d1e2515" href="#d1e2515">o:ns-map</a>, <a name="ix_d1e2551" href="#d1e2551">o:ns-map-from-nodes</a>, <a name="ix_d1e2133" href="#d1e2133">o:ntext</a>, <a name="ix_d1e386" href="#d1e386">o:parse-csv</a>, <a name="ix_d1e208" href="#d1e208">o:parse-html</a>, <a name="ix_d1e313" href="#d1e313">o:parse-json</a>, <a name="ix_d1e1491" href="#d1e1491">o:postwalk</a>, <a name="ix_d1e1513" href="#d1e1513">o:prewalk</a>, <a name="ix_d1e2476" href="#d1e2476">o:qname</a>, <a name="ix_d1e2428" href="#d1e2428">o:qname-resolver</a>, <a name="ix_d1e350" href="#d1e350">o:read-csv</a>, <a name="ix_d1e172" href="#d1e172">o:read-html</a>, <a name="ix_d1e280" href="#d1e280">o:read-json</a>, <a name="ix_d1e244" href="#d1e244">o:read-text</a>, <a name="ix_d1e136" href="#d1e136">o:read-xml</a>, <a name="ix_d1e2197" href="#d1e2197">o:remove-attr</a>, <a name="ix_d1e1666" href="#d1e1666">o:remove-attr-handlers</a>, <a name="ix_d1e2276" href="#d1e2276">o:remove-class</a>, <a name="ix_d1e1611" href="#d1e1611">o:remove-handler</a>, <a name="ix_d1e2315" href="#d1e2315">o:rename</a>, <a name="ix_d1e1689" href="#d1e1689">o:repeat</a>, <a name="ix_d1e1820" href="#d1e1820">o:replace</a>, <a name="ix_d1e1432" href="#d1e1432">o:select</a>, <a name="ix_d1e2692" href="#d1e2692">o:select-keys</a>, <a name="ix_d1e1250" href="#d1e1250">o:seq</a>, <a name="ix_d1e2158" href="#d1e2158">o:set-attr</a>, <a name="ix_d1e1633" href="#d1e1633">o:set-attr-handlers</a>, <a name="ix_d1e1578" href="#d1e1578">o:set-handler</a>, <a name="ix_d1e1040" href="#d1e1040">o:size</a>, <a name="ix_d1e1399" href="#d1e1399">o:sort</a>, <a name="ix_d1e978" href="#d1e978">o:tag</a>, <a name="ix_d1e964" href="#d1e964">o:tail</a>, <a name="ix_d1e2105" href="#d1e2105">o:text</a>, <a name="ix_d1e1275" href="#d1e1275">o:tree-seq</a>, <a name="ix_d1e1895" href="#d1e1895">o:unwrap</a>, <a name="ix_d1e1861" href="#d1e1861">o:wrap</a>, <a name="ix_d1e658" href="#d1e658">o:xml</a>, <a name="ix_d1e2354" href="#d1e2354">o:xslt</a>
+> <a name="ix_d1e2821" href="#d1e2821">o:add-attr-token</a>, <a name="ix_d1e2865" href="#d1e2865">o:add-class</a>, <a name="ix_d1e2664" href="#d1e2664">o:advise-attr</a>, <a name="ix_d1e2746" href="#d1e2746">o:advise-attrs</a>, <a name="ix_d1e2503" href="#d1e2503">o:after</a>, <a name="ix_d1e1551" href="#d1e1551">o:apply</a>, <a name="ix_d1e1360" href="#d1e1360">o:attributes</a>, <a name="ix_d1e1374" href="#d1e1374">o:attrs</a>, <a name="ix_d1e2464" href="#d1e2464">o:before</a>, <a name="ix_d1e691" href="#d1e691">o:builder</a>, <a name="ix_d1e1346" href="#d1e1346">o:children</a>, <a name="ix_d1e1962" href="#d1e1962">o:choose</a>, <a name="ix_d1e1693" href="#d1e1693">o:comp</a>, <a name="ix_d1e944" href="#d1e944">o:compile-rules</a>, <a name="ix_d1e1019" href="#d1e1019">o:compile-stylesheet</a>, <a name="ix_d1e1727" href="#d1e1727">o:conj</a>, <a name="ix_d1e2439" href="#d1e2439">o:copy</a>, <a name="ix_d1e476" href="#d1e476">o:doc</a>, <a name="ix_d1e1824" href="#d1e1824">o:filter</a>, <a name="ix_d1e2120" href="#d1e2120">o:flatten</a>, <a name="ix_d1e1791" href="#d1e1791">o:for-each</a>, <a name="ix_d1e213" href="#d1e213">o:get-html</a>, <a name="ix_d1e1504" href="#d1e1504">o:has-attr</a>, <a name="ix_d1e1523" href="#d1e1523">o:has-attrs</a>, <a name="ix_d1e1537" href="#d1e1537">o:has-handler</a>, <a name="ix_d1e1303" href="#d1e1303">o:head</a>, <a name="ix_d1e1710" href="#d1e1710">o:identity</a>, <a name="ix_d1e2297" href="#d1e2297">o:insert</a>, <a name="ix_d1e2542" href="#d1e2542">o:insert-after</a>, <a name="ix_d1e2581" href="#d1e2581">o:insert-before</a>, <a name="ix_d1e1456" href="#d1e1456">o:is-element</a>, <a name="ix_d1e1470" href="#d1e1470">o:is-handler</a>, <a name="ix_d1e1442" href="#d1e1442">o:is-text-node</a>, <a name="ix_d1e1243" href="#d1e1243">o:json</a>, <a name="ix_d1e733" href="#d1e733">o:map-builder</a>, <a name="ix_d1e3145" href="#d1e3145">o:name</a>, <a name="ix_d1e3167" href="#d1e3167">o:name-resolver</a>, <a name="ix_d1e3184" href="#d1e3184">o:ns</a>, <a name="ix_d1e3201" href="#d1e3201">o:ns-builder</a>, <a name="ix_d1e1408" href="#d1e1408">o:ntext</a>, <a name="ix_d1e424" href="#d1e424">o:parse-csv</a>, <a name="ix_d1e246" href="#d1e246">o:parse-html</a>, <a name="ix_d1e352" href="#d1e352">o:parse-json</a>, <a name="ix_d1e2142" href="#d1e2142">o:postwalk</a>, <a name="ix_d1e2164" href="#d1e2164">o:prewalk</a>, <a name="ix_d1e3089" href="#d1e3089">o:qname</a>, <a name="ix_d1e3128" href="#d1e3128">o:qname-resolver</a>, <a name="ix_d1e388" href="#d1e388">o:read-csv</a>, <a name="ix_d1e177" href="#d1e177">o:read-html</a>, <a name="ix_d1e318" href="#d1e318">o:read-json</a>, <a name="ix_d1e282" href="#d1e282">o:read-text</a>, <a name="ix_d1e141" href="#d1e141">o:read-xml</a>, <a name="ix_d1e2904" href="#d1e2904">o:remove-att-token</a>, <a name="ix_d1e2782" href="#d1e2782">o:remove-attr</a>, <a name="ix_d1e2275" href="#d1e2275">o:remove-attr-handlers</a>, <a name="ix_d1e2947" href="#d1e2947">o:remove-class</a>, <a name="ix_d1e2219" href="#d1e2219">o:remove-handler</a>, <a name="ix_d1e2986" href="#d1e2986">o:rename</a>, <a name="ix_d1e1899" href="#d1e1899">o:repeat</a>, <a name="ix_d1e2336" href="#d1e2336">o:replace</a>, <a name="ix_d1e3267" href="#d1e3267">o:repr</a>, <a name="ix_d1e2008" href="#d1e2008">o:select</a>, <a name="ix_d1e1763" href="#d1e1763">o:seq</a>, <a name="ix_d1e2621" href="#d1e2621">o:set-attr</a>, <a name="ix_d1e2241" href="#d1e2241">o:set-attr-handlers</a>, <a name="ix_d1e2707" href="#d1e2707">o:set-attrs</a>, <a name="ix_d1e2186" href="#d1e2186">o:set-handler</a>, <a name="ix_d1e1425" href="#d1e1425">o:size</a>, <a name="ix_d1e1857" href="#d1e1857">o:sort</a>, <a name="ix_d1e1318" href="#d1e1318">o:tag</a>, <a name="ix_d1e1332" href="#d1e1332">o:tail</a>, <a name="ix_d1e1391" href="#d1e1391">o:text</a>, <a name="ix_d1e591" href="#d1e591">o:transform</a>, <a name="ix_d1e555" href="#d1e555">o:transformer</a>, <a name="ix_d1e2062" href="#d1e2062">o:tree-seq</a>, <a name="ix_d1e2410" href="#d1e2410">o:unwrap</a>, <a name="ix_d1e2377" href="#d1e2377">o:wrap</a>, <a name="ix_d1e752" href="#d1e752">o:xf-builder</a>, <a name="ix_d1e801" href="#d1e801">o:xml</a>, <a name="ix_d1e3025" href="#d1e3025">o:xslt</a>, <a name="ix_d1e766" href="#d1e766">o:xslt-builder</a>
 
 See: <a href="https://github.com/xokomola/origami/blob/master/origami.xqm">source</a>
 
@@ -14,12 +14,29 @@ See: <a href="https://github.com/xokomola/origami/blob/master/origami.xqm">sourc
 
 ### origami.xqm<br/>http://xokomola.com/xquery/origami
 
-####  <a name="d1e2236" href="#ix_d1e2236">o:add-class</a>
+####  <a name="d1e2821" href="#ix_d1e2821">o:add-attr-token</a>
+
+~~~xquery
+o:add-attr-token(
+  $attr as xs:string,
+  $tokens as xs:string*)
+  as function(array(*)) as array(*)
+~~~
+
+~~~xquery
+o:add-attr-token(
+  $node as array(*),
+  $attr as xs:string,
+  $tokens as xs:string*)
+  as array(*)
+~~~
+
+####  <a name="d1e2865" href="#ix_d1e2865">o:add-class</a>
 
 ~~~xquery
 o:add-class(
-  $names as xs:string*)
-  as function(item()*) as item()*
+  $class-names as xs:string*)
+  as function(array(*)) as array(*)
 ~~~
 
 Create a node transformer that adds one or more class names to
@@ -28,21 +45,56 @@ each element in the nodes passed.
 
 ~~~xquery
 o:add-class(
-  $element as array(*),
-  $names as xs:string*)
-  as item()*
+  $node as array(*),
+  $class-names as xs:string*)
+  as array(*)
 ~~~
 
 Add one or more `$names` to the class attribute of `$element`.
 If it doesn't exist it is added.
 
 
-####  <a name="d1e1987" href="#ix_d1e1987">o:after</a>
+####  <a name="d1e2664" href="#ix_d1e2664">o:advise-attr</a>
+
+~~~xquery
+o:advise-attr(
+  $name as xs:string,
+  $value as item()*)
+  as function(array(*)) as array(*)
+~~~
+
+~~~xquery
+o:advise-attr(
+  $node as array(*),
+  $name as xs:string,
+  $value as item()*)
+  as array(*)
+~~~
+
+####  <a name="d1e2746" href="#ix_d1e2746">o:advise-attrs</a>
+
+~~~xquery
+o:advise-attrs(
+  $attrs as map(*))
+  as function(array(*)) as array(*)
+~~~
+
+Set attributes that aren't already set on `$node`.
+
+
+~~~xquery
+o:advise-attrs(
+  $node as array(*),
+  $attrs as map(*))
+  as array(*)
+~~~
+
+####  <a name="d1e2503" href="#ix_d1e2503">o:after</a>
 
 ~~~xquery
 o:after(
   $after as item()*)
-  as function(item()*) as item()*
+  as function(item()) as item()*
 ~~~
 
 Create a node transformer that inserts `$after` after
@@ -51,7 +103,7 @@ the nodes passed in.
 
 ~~~xquery
 o:after(
-  $nodes as item()*,
+  $node as item(),
   $after as item()*)
   as item()*
 ~~~
@@ -59,7 +111,7 @@ o:after(
 Inserts the `$after` nodes, after `$nodes`.
 
 
-####  <a name="d1e1057" href="#ix_d1e1057">o:apply</a>
+####  <a name="d1e1551" href="#ix_d1e1551">o:apply</a>
 
 ~~~xquery
 o:apply(
@@ -82,71 +134,31 @@ o:apply(
   as item()*
 ~~~
 
-####  <a name="d1e1148" href="#ix_d1e1148">o:apply-attributes</a>
-
-~~~xquery
-o:apply-attributes(
-  $element as array(*),
-  $data as item()*)
-  as item()*
-~~~
-
-####  <a name="d1e1128" href="#ix_d1e1128">o:apply-element</a>
-
-~~~xquery
-o:apply-element(
-  $element as array(*),
-  $data as item()*)
-  as item()*
-~~~
-
-####  <a name="d1e1195" href="#ix_d1e1195">o:apply-handler</a>
-
-~~~xquery
-o:apply-handler(
-  $handler as item(),
-  $owner as array(*)?,
-  $data as item()*)
-  as item()*
-~~~
-
-####  <a name="d1e1114" href="#ix_d1e1114">o:apply-rules</a>
-
-~~~xquery
-o:apply-rules(
-  $data as item()*)
-  as function(*)
-~~~
-
-####  <a name="d1e1009" href="#ix_d1e1009">o:attributes</a>
+####  <a name="d1e1360" href="#ix_d1e1360">o:attributes</a>
 
 ~~~xquery
 o:attributes(
-  $nodes as item()*)
-  as map(*)*
+  $node as array(*)?)
+  as map(*)?
 ~~~
 
-####  <a name="d1e1023" href="#ix_d1e1023">o:attrs</a>
+####  <a name="d1e1374" href="#ix_d1e1374">o:attrs</a>
 
 ~~~xquery
 o:attrs(
-  $nodes as item()*)
-  as map(*)*
+  $node as array(*)?)
+  as map(*)
 ~~~
 
 Always returns a map even if element has no attributes.
 
-Note that for access to attributes in handlers using the lookup operator (?)
-you can use both o:attrs($e)?foo as well as o:attributes($e)?foo because
-()?foo will work just like map{}?foo.
 
-
-####  <a name="d1e1948" href="#ix_d1e1948">o:before</a>
+####  <a name="d1e2464" href="#ix_d1e2464">o:before</a>
 
 ~~~xquery
 o:before(
   $before as item()*)
-  as function(item()*) as item()*
+  as function(item()) as item()*
 ~~~
 
 Create a node transformer that inserts `$before` before
@@ -155,7 +167,7 @@ the nodes passed in.
 
 ~~~xquery
 o:before(
-  $nodes as item()*,
+  $node as item(),
   $before as item()*)
   as item()*
 ~~~
@@ -163,18 +175,7 @@ o:before(
 Inserts the `$before` nodes, before `$nodes`.
 
 
-####  <a name="d1e565" href="#ix_d1e565">o:bind-handlers-to-node</a>
-
-~~~xquery
-o:bind-handlers-to-node(
-  $rules as map(*))
-  as function(*)
-~~~
-
-Given an extracted element node and adds the matching rules to it.
-
-
-####  <a name="d1e601" href="#ix_d1e601">o:builder</a>
+####  <a name="d1e691" href="#ix_d1e691">o:builder</a>
 
 ~~~xquery
 o:builder() as map(*)
@@ -193,18 +194,15 @@ o:builder(
   as map(*)
 ~~~
 
-####  <a name="d1e992" href="#ix_d1e992">o:children</a>
+####  <a name="d1e1346" href="#ix_d1e1346">o:children</a>
 
 ~~~xquery
 o:children(
-  $nodes as item()*)
+  $node as array(*)?)
   as item()*
 ~~~
 
-Return child nodes of a mu-element as a sequence.
-
-
-####  <a name="d1e1735" href="#ix_d1e1735">o:choose</a>
+####  <a name="d1e1962" href="#ix_d1e1962">o:choose</a>
 
 ~~~xquery
 o:choose(
@@ -222,19 +220,76 @@ Selector:
 Choices:
 
 - array: selector => int
-- map: selector => 
+- map: selector =>
 - function(int*|key*) => fn(nodes)
 
 
 ~~~xquery
 o:choose(
-  $nodes as item()*,
+  $node as item(),
   $selector as item()*,
   $choices as function(*))
   as item()*
 ~~~
 
-####  <a name="d1e1923" href="#ix_d1e1923">o:copy</a>
+####  <a name="d1e1693" href="#ix_d1e1693">o:comp</a>
+
+~~~xquery
+o:comp(
+  $fns as item()*)
+  as function(item()*) as item()*
+~~~
+
+Returns a function that composes the passed functions. All functions
+have arity 1.
+TODO: what about other arities?
+TODO: in Clojure do evaluates in sequence, maybe use compose.
+
+
+####  <a name="d1e944" href="#ix_d1e944">o:compile-rules</a>
+
+~~~xquery
+o:compile-rules(
+  $rules as array(*)+)
+  as map(*)*
+~~~
+
+####  <a name="d1e1019" href="#ix_d1e1019">o:compile-stylesheet</a>
+
+~~~xquery
+o:compile-stylesheet(
+  $rules as map(*))
+  as element(*)
+~~~
+
+~~~xquery
+o:compile-stylesheet(
+  $rules as map(*),
+  $namespaces as map(*))
+  as element(*)
+~~~
+
+####  <a name="d1e1727" href="#ix_d1e1727">o:conj</a>
+
+~~~xquery
+o:conj(
+  $items as item()*)
+  as item()*
+~~~
+
+Returns a function that conjoins items to a sequence.
+The type of sequence is determined by the type of the $seq
+argument.
+
+
+~~~xquery
+o:conj(
+  $seq as item()*,
+  $items as item()*)
+  as item()*
+~~~
+
+####  <a name="d1e2439" href="#ix_d1e2439">o:copy</a>
 
 ~~~xquery
 o:copy() as function(item()*) as item()*
@@ -245,37 +300,11 @@ Copy nodes without any transformation.
 
 ~~~xquery
 o:copy(
-  $content as item()*)
+  $node as item())
   as item()*
 ~~~
 
-####  <a name="d1e2609" href="#ix_d1e2609">o:default-ns-builder</a>
-
-~~~xquery
-o:default-ns-builder(
-  $default-namespace-uri as xs:string)
-  as map(*)
-~~~
-
-~~~xquery
-o:default-ns-builder(
-  $builder as map(*),
-  $default-namespace-uri as xs:string)
-  as map(*)
-~~~
-
-####  <a name="d1e1219" href="#ix_d1e1219">o:do</a>
-
-~~~xquery
-o:do(
-  $fns as item()*)
-  as item()*
-~~~
-
-Compose functions.
-
-
-####  <a name="d1e438" href="#ix_d1e438">o:doc</a>
+####  <a name="d1e476" href="#ix_d1e476">o:doc</a>
 
 ~~~xquery
 o:doc(
@@ -293,21 +322,7 @@ o:doc(
   as item()*
 ~~~
 
-####  <a name="d1e2675" href="#ix_d1e2675">o:doc-repr</a>
-
-~~~xquery
-o:doc-repr(
-  $mu as item()*)
-  as item()*
-~~~
-
-Renders a representation of a document where all functions
-are shown with a string representation.
-This can be used for inspection and in tests. Function items
-cannot be atomized or compared.
-
-
-####  <a name="d1e1366" href="#ix_d1e1366">o:filter</a>
+####  <a name="d1e1824" href="#ix_d1e1824">o:filter</a>
 
 ~~~xquery
 o:filter(
@@ -319,18 +334,69 @@ o:filter(
 ~~~xquery
 o:filter(
   $fn as function(item()) as xs:boolean)
-  as function(*)
-~~~
-
-####  <a name="d1e1564" href="#ix_d1e1564">o:handler</a>
-
-~~~xquery
-o:handler(
-  $element as array(*))
   as item()*
 ~~~
 
-####  <a name="d1e1550" href="#ix_d1e1550">o:has-handler</a>
+####  <a name="d1e2120" href="#ix_d1e2120">o:flatten</a>
+
+~~~xquery
+o:flatten() as function(item()*) as item()*
+~~~
+
+~~~xquery
+o:flatten(
+  $nodes as item()*)
+  as item()*
+~~~
+
+####  <a name="d1e1791" href="#ix_d1e1791">o:for-each</a>
+
+~~~xquery
+o:for-each(
+  $nodes as item()*,
+  $fn as function(item()) as item()*)
+  as item()*
+~~~
+
+~~~xquery
+o:for-each(
+  $fn as function(item()) as item()*)
+  as item()*
+~~~
+
+####  <a name="d1e213" href="#ix_d1e213">o:get-html</a>
+
+~~~xquery
+o:get-html(
+  $uri as xs:string)
+  as item()*
+~~~
+
+~~~xquery
+o:get-html(
+  $uri as xs:string,
+  $options as map(xs:string, xs:string))
+  as item()*
+~~~
+
+####  <a name="d1e1504" href="#ix_d1e1504">o:has-attr</a>
+
+~~~xquery
+o:has-attr(
+  $node as item()?,
+  $attr as xs:string)
+  as xs:boolean
+~~~
+
+####  <a name="d1e1523" href="#ix_d1e1523">o:has-attrs</a>
+
+~~~xquery
+o:has-attrs(
+  $node as item()?)
+  as xs:boolean
+~~~
+
+####  <a name="d1e1537" href="#ix_d1e1537">o:has-handler</a>
 
 ~~~xquery
 o:has-handler(
@@ -338,24 +404,15 @@ o:has-handler(
   as xs:boolean
 ~~~
 
-####  <a name="d1e949" href="#ix_d1e949">o:head</a>
+####  <a name="d1e1303" href="#ix_d1e1303">o:head</a>
 
 ~~~xquery
 o:head(
-  $element as array(*)?)
-  as item()*
+  $node as array(*)?)
+  as item()?
 ~~~
 
-####  <a name="d1e2417" href="#ix_d1e2417">o:html-resolver</a>
-
-~~~xquery
-o:html-resolver() as function(xs:string) as xs:QName
-~~~
-
-Returns a name resolver function with the HTML namespace as default.
-
-
-####  <a name="d1e1236" href="#ix_d1e1236">o:identity</a>
+####  <a name="d1e1710" href="#ix_d1e1710">o:identity</a>
 
 ~~~xquery
 o:identity(
@@ -363,7 +420,10 @@ o:identity(
   as item()*
 ~~~
 
-####  <a name="d1e1781" href="#ix_d1e1781">o:insert</a>
+Returns the argument unmodified.
+
+
+####  <a name="d1e2297" href="#ix_d1e2297">o:insert</a>
 
 ~~~xquery
 o:insert(
@@ -377,7 +437,7 @@ element with `$content`.
 
 ~~~xquery
 o:insert(
-  $context as item()*,
+  $node as array(*),
   $content as item()*)
   as item()*
 ~~~
@@ -385,12 +445,12 @@ o:insert(
 Replace the child nodes of `$element` with `$content`.
 
 
-####  <a name="d1e2026" href="#ix_d1e2026">o:insert-after</a>
+####  <a name="d1e2542" href="#ix_d1e2542">o:insert-after</a>
 
 ~~~xquery
 o:insert-after(
   $append as item()*)
-  as function(item()*) as item()*
+  as function(array(*)) as array(*)
 ~~~
 
 Create a node transformer that appends `$append` nodes
@@ -399,21 +459,21 @@ to the child nodes of each element of `$nodes`.
 
 ~~~xquery
 o:insert-after(
-  $nodes as item()*,
+  $node as array(*),
   $append as item()*)
-  as item()*
+  as array(*)
 ~~~
 
 Inserts `$append` nodes to the child nodes of each element in
 `$nodes`.
 
 
-####  <a name="d1e2065" href="#ix_d1e2065">o:insert-before</a>
+####  <a name="d1e2581" href="#ix_d1e2581">o:insert-before</a>
 
 ~~~xquery
 o:insert-before(
   $prepend as item()*)
-  as function(item()*) as item()*
+  as function(array(*)) as array(*)
 ~~~
 
 Create a node transformer that prepends `$prepend` nodes
@@ -422,16 +482,16 @@ to the child nodes of each element of `$nodes`.
 
 ~~~xquery
 o:insert-before(
-  $nodes as item()*,
+  $node as array(*),
   $prepend as item()*)
-  as item()*
+  as array(*)
 ~~~
 
 Inserts `$prepend` nodes before the first child node of each element
 in `$nodes`.
 
 
-####  <a name="d1e1167" href="#ix_d1e1167">o:is-element</a>
+####  <a name="d1e1456" href="#ix_d1e1456">o:is-element</a>
 
 ~~~xquery
 o:is-element(
@@ -439,110 +499,81 @@ o:is-element(
   as xs:boolean
 ~~~
 
-####  <a name="d1e1181" href="#ix_d1e1181">o:is-element-or-handler</a>
-
-~~~xquery
-o:is-element-or-handler(
-  $node as item()?)
-  as xs:boolean?
-~~~
-
-####  <a name="d1e1536" href="#ix_d1e1536">o:is-handler</a>
+####  <a name="d1e1470" href="#ix_d1e1470">o:is-handler</a>
 
 ~~~xquery
 o:is-handler(
-  $maybe-h as item()?)
+  $node as item()?)
   as xs:boolean
 ~~~
 
-####  <a name="d1e889" href="#ix_d1e889">o:json</a>
+####  <a name="d1e1442" href="#ix_d1e1442">o:is-text-node</a>
+
+~~~xquery
+o:is-text-node(
+  $node as item()?)
+  as xs:boolean
+~~~
+
+####  <a name="d1e1243" href="#ix_d1e1243">o:json</a>
 
 ~~~xquery
 o:json(
-  $mu as item()*)
+  $nodes as item()*)
   as xs:string
 ~~~
 
-Converts μ-nodes to JSON with the default name resolver.
+Converts mu-nodes to JSON with the default name resolver.
 
 
 ~~~xquery
 o:json(
-  $mu as item()*,
+  $nodes as item()*,
   $name-resolver as function(*))
   as xs:string
 ~~~
 
-Converts μ-nodes to JSON using a name-resolver.
+Converts mu-nodes to JSON using a name-resolver.
 
 
-####  <a name="d1e1333" href="#ix_d1e1333">o:map</a>
-
-~~~xquery
-o:map(
-  $nodes as item()*,
-  $fn as function(item()) as item()*)
-  as item()*
-~~~
+####  <a name="d1e733" href="#ix_d1e733">o:map-builder</a>
 
 ~~~xquery
-o:map(
-  $fn as function(item()) as item()*)
-  as function(*)
-~~~
-
-####  <a name="d1e2568" href="#ix_d1e2568">o:ns-builder</a>
-
-~~~xquery
-o:ns-builder() as map(*)
-~~~
-
-~~~xquery
-o:ns-builder(
-  $nodes-or-map as item()*)
+o:map-builder(
+  $rules as map(*),
+  $options as map(*))
   as map(*)
 ~~~
 
+####  <a name="d1e3145" href="#ix_d1e3145">o:name</a>
+
 ~~~xquery
-o:ns-builder(
-  $builder as map(*),
-  $nodes-or-map as item()*)
-  as map(*)
+o:name(
+  $name as xs:string,
+  $resolver as function(xs:string) as xs:string?)
+  as xs:string
 ~~~
 
-####  <a name="d1e2543" href="#ix_d1e2543">o:ns-default-map</a>
+Resolve a name using the resolver function (may be a map). If the resolver
+returns the empty sequence this will return the original name.
+
+
+####  <a name="d1e3167" href="#ix_d1e3167">o:name-resolver</a>
 
 ~~~xquery
-o:ns-default-map() as map(*)
+o:name-resolver(
+  $resolver as function(xs:string) as xs:string?)
+  as function(xs:string) as xs:string
 ~~~
 
-####  <a name="d1e2515" href="#ix_d1e2515">o:ns-map</a>
+Returns a name resolver function from the namespace map passed as it's argument.
+
+
+####  <a name="d1e3184" href="#ix_d1e3184">o:ns</a>
 
 ~~~xquery
-o:ns-map() as map(*)
-~~~
-
-Builds a namespace map from the default namespace map provided in the
-XML file nsmap.xml.
-
-
-~~~xquery
-o:ns-map(
-  $ns-map as map(*))
-  as map(*)
-~~~
-
-Builds a namespace map from the default namespace map provided in the
-XML file nsmap.xml and adding extra namespace mappings from a map provided
-as the argument. The latter mappings will override existing mappings in the
-default namespace map.
-
-
-####  <a name="d1e2551" href="#ix_d1e2551">o:ns-map-from-nodes</a>
-
-~~~xquery
-o:ns-map-from-nodes(
-  $nodes as node()*)
+o:ns(
+  $namespaces as item()*)
   as map(*)
 ~~~
 
@@ -556,23 +587,34 @@ what you expect if you pass insane XML fragments.
 [1] http://lists.xml.org/archives/xml-dev/200204/msg00170.html
 
 
-####  <a name="d1e2133" href="#ix_d1e2133">o:ntext</a>
+####  <a name="d1e3201" href="#ix_d1e3201">o:ns-builder</a>
 
 ~~~xquery
-o:ntext() as function(item()*) as item()*
+o:ns-builder(
+  $namespaces as item()*)
+  as map(*)
+~~~
+
+~~~xquery
+o:ns-builder(
+  $builder as map(*),
+  $namespaces as item()*)
+  as map(*)
+~~~
+
+####  <a name="d1e1408" href="#ix_d1e1408">o:ntext</a>
+
+~~~xquery
+o:ntext(
+  $nodes as item()*)
+  as xs:string?
 ~~~
 
 Create a node transformer that returns a text node with
 the space normalized string value of a node.
 
 
-~~~xquery
-o:ntext(
-  $nodes as item()*)
-  as item()*
-~~~
-
-####  <a name="d1e386" href="#ix_d1e386">o:parse-csv</a>
+####  <a name="d1e424" href="#ix_d1e424">o:parse-csv</a>
 
 ~~~xquery
 o:parse-csv(
@@ -587,7 +629,7 @@ o:parse-csv(
   as array(*)*
 ~~~
 
-####  <a name="d1e208" href="#ix_d1e208">o:parse-html</a>
+####  <a name="d1e246" href="#ix_d1e246">o:parse-html</a>
 
 ~~~xquery
 o:parse-html(
@@ -595,7 +637,7 @@ o:parse-html(
   as element()
 ~~~
 
-Note that binary or strings can be passed to html:parse, in which case encoding 
+Note that binary or strings can be passed to html:parse, in which case encoding
 can be used to override automatic detection.
 We can also just pass in a seq of strings.
 
@@ -607,7 +649,7 @@ o:parse-html(
   as element()
 ~~~
 
-####  <a name="d1e313" href="#ix_d1e313">o:parse-json</a>
+####  <a name="d1e352" href="#ix_d1e352">o:parse-json</a>
 
 ~~~xquery
 o:parse-json(
@@ -631,7 +673,7 @@ o:parse-json(
   as item()?
 ~~~
 
-####  <a name="d1e1491" href="#ix_d1e1491">o:postwalk</a>
+####  <a name="d1e2142" href="#ix_d1e2142">o:postwalk</a>
 
 ~~~xquery
 o:postwalk(
@@ -643,7 +685,7 @@ o:postwalk(
 Generic walker function (depth-first).
 
 
-####  <a name="d1e1513" href="#ix_d1e1513">o:prewalk</a>
+####  <a name="d1e2164" href="#ix_d1e2164">o:prewalk</a>
 
 ~~~xquery
 o:prewalk(
@@ -655,7 +697,7 @@ o:prewalk(
 Generic walker function (breadth-first).
 
 
-####  <a name="d1e2476" href="#ix_d1e2476">o:qname</a>
+####  <a name="d1e3089" href="#ix_d1e3089">o:qname</a>
 
 ~~~xquery
 o:qname(
@@ -670,7 +712,7 @@ Throws a dynamic error FOCA0002 with a prefixed name.
 ~~~xquery
 o:qname(
   $name as xs:string,
-  $ns-map as map(*))
+  $resolver as item())
   as xs:QName
 ~~~
 
@@ -681,32 +723,18 @@ Returns a QName in a made-up namespace URI if the prefix is not defined in the
 namespace map.
 
 
-####  <a name="d1e2428" href="#ix_d1e2428">o:qname-resolver</a>
-
-~~~xquery
-o:qname-resolver() as function(xs:string) as xs:QName
-~~~
-
-Returns a name resolver function from the default namespace map (nsmap.xml).
-
+####  <a name="d1e3128" href="#ix_d1e3128">o:qname-resolver</a>
 
 ~~~xquery
 o:qname-resolver(
-  $ns-map as map(*))
+  $resolver as item())
   as function(xs:string) as xs:QName
 ~~~
 
-Returns a name resolver function from the namespace map passed as it's argument.
+Returns a QName resolver function from the namespace map passed as it's argument.
 
 
-~~~xquery
-o:qname-resolver(
-  $ns-map as map(*),
-  $default-namespace-uri as xs:string)
-  as function(xs:string) as xs:QName
-~~~
-
-####  <a name="d1e350" href="#ix_d1e350">o:read-csv</a>
+####  <a name="d1e388" href="#ix_d1e388">o:read-csv</a>
 
 ~~~xquery
 o:read-csv(
@@ -730,7 +758,7 @@ o:read-csv(
   as array(*)*
 ~~~
 
-####  <a name="d1e172" href="#ix_d1e172">o:read-html</a>
+####  <a name="d1e177" href="#ix_d1e177">o:read-html</a>
 
 ~~~xquery
 o:read-html(
@@ -751,7 +779,7 @@ o:read-html(
   as element()
 ~~~
 
-####  <a name="d1e280" href="#ix_d1e280">o:read-json</a>
+####  <a name="d1e318" href="#ix_d1e318">o:read-json</a>
 
 ~~~xquery
 o:read-json(
@@ -766,7 +794,7 @@ o:read-json(
   as item()?
 ~~~
 
-####  <a name="d1e244" href="#ix_d1e244">o:read-text</a>
+####  <a name="d1e282" href="#ix_d1e282">o:read-text</a>
 
 ~~~xquery
 o:read-text(
@@ -787,7 +815,7 @@ o:read-text(
   as xs:string*
 ~~~
 
-####  <a name="d1e136" href="#ix_d1e136">o:read-xml</a>
+####  <a name="d1e141" href="#ix_d1e141">o:read-xml</a>
 
 ~~~xquery
 o:read-xml(
@@ -812,12 +840,29 @@ new document and it is discarded after the query ends.
 For options see: http://docs.basex.org/wiki/Options#Parsing
 
 
-####  <a name="d1e2197" href="#ix_d1e2197">o:remove-attr</a>
+####  <a name="d1e2904" href="#ix_d1e2904">o:remove-att-token</a>
+
+~~~xquery
+o:remove-att-token(
+  $att as xs:string,
+  $tokens as xs:string*)
+  as function(array(*)) as array(*)
+~~~
+
+~~~xquery
+o:remove-att-token(
+  $node as array(*),
+  $att as xs:string,
+  $tokens as xs:string*)
+  as array(*)
+~~~
+
+####  <a name="d1e2782" href="#ix_d1e2782">o:remove-attr</a>
 
 ~~~xquery
 o:remove-attr(
-  $remove-atts as xs:string*)
-  as function(item()*) as item()*
+  $attr-names as xs:string*)
+  as function(array(*)) as array(*)
 ~~~
 
 Create a node transformer that remove attributes.
@@ -828,15 +873,15 @@ it will be silently ignored.
 
 ~~~xquery
 o:remove-attr(
-  $element as array(*),
-  $names as item()*)
-  as item()*
+  $node as array(*),
+  $attr-names as xs:string*)
+  as array(*)
 ~~~
 
 Remove attributes from each element in `$nodes`.
 
 
-####  <a name="d1e1666" href="#ix_d1e1666">o:remove-attr-handlers</a>
+####  <a name="d1e2275" href="#ix_d1e2275">o:remove-attr-handlers</a>
 
 ~~~xquery
 o:remove-attr-handlers(
@@ -848,12 +893,12 @@ o:remove-attr-handlers(
 o:remove-attr-handlers() as function(*)
 ~~~
 
-####  <a name="d1e2276" href="#ix_d1e2276">o:remove-class</a>
+####  <a name="d1e2947" href="#ix_d1e2947">o:remove-class</a>
 
 ~~~xquery
 o:remove-class(
-  $names as xs:string*)
-  as function(item()*) as item()*
+  $class-names as xs:string*)
+  as function(array(*)) as array(*)
 ~~~
 
 Create a node transformer that removes one or more `$names` from the
@@ -863,9 +908,9 @@ be removed from the element.
 
 ~~~xquery
 o:remove-class(
-  $element as array(*),
-  $names as xs:string*)
-  as item()*
+  $node as array(*),
+  $class-names as xs:string*)
+  as array(*)
 ~~~
 
 Remove one or more `$names` from the class attribute of `$element`.
@@ -873,7 +918,7 @@ If the class attribute is empty after removing names it will be removed
 from the element.
 
 
-####  <a name="d1e1611" href="#ix_d1e1611">o:remove-handler</a>
+####  <a name="d1e2219" href="#ix_d1e2219">o:remove-handler</a>
 
 ~~~xquery
 o:remove-handler(
@@ -885,12 +930,12 @@ o:remove-handler(
 o:remove-handler() as function(*)
 ~~~
 
-####  <a name="d1e2315" href="#ix_d1e2315">o:rename</a>
+####  <a name="d1e2986" href="#ix_d1e2986">o:rename</a>
 
 ~~~xquery
 o:rename(
-  $name as item())
-  as function(item()*) as item()*
+  $element-name as item())
+  as function(array(*)) as array(*)
 ~~~
 
 Create a node-transformer that renames element nodes, passing non-element
@@ -905,35 +950,44 @@ Renaming can be done using a:
 
 ~~~xquery
 o:rename(
-  $nodes as item()*,
-  $name as item())
-  as item()*
+  $node as array(*),
+  $element-name as item())
+  as array(*)
 ~~~
 
 Renames elements in `$nodes`.
 
 
-####  <a name="d1e1689" href="#ix_d1e1689">o:repeat</a>
+####  <a name="d1e1899" href="#ix_d1e1899">o:repeat</a>
 
 ~~~xquery
 o:repeat(
-  $nodes as item()*,
+  $node as item()*,
   $repeat-seq as item()*,
   $fn as function(*))
   as item()*
 ~~~
 
-Repeat the incoming nodes and feed them through the functions.
+Repeat the incoming nodes and feed them through the function.
 
 
 ~~~xquery
 o:repeat(
   $repeat-seq as item()*,
   $fn as function(*))
+  as function(item()*) as item()*
+~~~
+
+A node repeating function, also works with prepped node handlers
+
+
+~~~xquery
+o:repeat(
+  $repeat-seq as item()*)
   as item()*
 ~~~
 
-####  <a name="d1e1820" href="#ix_d1e1820">o:replace</a>
+####  <a name="d1e2336" href="#ix_d1e2336">o:replace</a>
 
 ~~~xquery
 o:replace() as function(*)
@@ -947,56 +1001,97 @@ o:replace(
 
 ~~~xquery
 o:replace(
-  $context as item()*,
+  $node as array(*),
   $content as item()*)
   as item()*
 ~~~
 
-####  <a name="d1e1432" href="#ix_d1e1432">o:select</a>
+####  <a name="d1e3267" href="#ix_d1e3267">o:repr</a>
+
+~~~xquery
+o:repr(
+  $nodes as item()*)
+  as item()*
+~~~
+
+Renders a representation of a document where all functions
+are shown with a string representation.
+This can be used for inspection and in tests. Function items
+cannot be atomized or compared.
+
+
+####  <a name="d1e2008" href="#ix_d1e2008">o:select</a>
 
 ~~~xquery
 o:select(
   $steps as array(*))
-  as function(*)
+  as function(item()*) as item()*
 ~~~
 
 ~~~xquery
 o:select(
-  $nodes as array(*)*,
+  $nodes as item()*,
   $steps as array(*))
-  as function(*)
+  as item()*
 ~~~
 
-####  <a name="d1e2692" href="#ix_d1e2692">o:select-keys</a>
+####  <a name="d1e1763" href="#ix_d1e1763">o:seq</a>
 
 ~~~xquery
-o:select-keys(
-  $map as map(*)?,
-  $keys as xs:anyAtomicType*)
-  as map(*)
+o:seq() as function(item()*) as item()*
 ~~~
 
-####  <a name="d1e1250" href="#ix_d1e1250">o:seq</a>
-
-~~~xquery
-o:seq() as item()*
-~~~
-
-Returns a sequence even if the argument is an array or a map.
+Returns a function that transforms an array or map into a sequence.
+A map item will be transformed into a sequence of two item arrays.
 
 
 ~~~xquery
 o:seq(
-  $mu as item()*)
+  $nodes as item()*)
   as item()*
 ~~~
 
-####  <a name="d1e2158" href="#ix_d1e2158">o:set-attr</a>
+Transforms an array or map item into a sequence.
+
+
+####  <a name="d1e2621" href="#ix_d1e2621">o:set-attr</a>
 
 ~~~xquery
 o:set-attr(
-  $attributes as map(*))
-  as function(item()*) as item()*
+  $name as xs:string,
+  $value as item()*)
+  as function(array(*)) as array(*)
+~~~
+
+~~~xquery
+o:set-attr(
+  $node as array(*),
+  $name as xs:string,
+  $value as item()*)
+  as array(*)
+~~~
+
+####  <a name="d1e2241" href="#ix_d1e2241">o:set-attr-handlers</a>
+
+~~~xquery
+o:set-attr-handlers(
+  $element as array(*),
+  $handlers as map(xs:string, function(*)))
+  as array(*)
+~~~
+
+~~~xquery
+o:set-attr-handlers(
+  $handlers as map(xs:string, function(*)))
+  as function(*)
+~~~
+
+####  <a name="d1e2707" href="#ix_d1e2707">o:set-attrs</a>
+
+~~~xquery
+o:set-attrs(
+  $attrs as map(*))
+  as function(array(*)) as array(*)
 ~~~
 
 Create a node transformer that sets attributes using a map
@@ -1004,31 +1099,16 @@ on each element in the nodes passed.
 
 
 ~~~xquery
-o:set-attr(
-  $nodes as item()*,
-  $attributes as map(*))
-  as item()*
-~~~
-
-Set attributes using a map on each element in `$nodes`.
-
-
-####  <a name="d1e1633" href="#ix_d1e1633">o:set-attr-handlers</a>
-
-~~~xquery
-o:set-attr-handlers(
-  $element as array(*),
-  $handlers as map(xs:string, function(*)))
+o:set-attrs(
+  $node as array(*),
+  $attrs as map(*))
   as array(*)
 ~~~
 
-~~~xquery
-o:set-attr-handlers(
-  $handlers as map(xs:string, function(*)))
-  as function(*)
-~~~
+Set attributes using a map on `$node`.
 
-####  <a name="d1e1578" href="#ix_d1e1578">o:set-handler</a>
+
+####  <a name="d1e2186" href="#ix_d1e2186">o:set-handler</a>
 
 ~~~xquery
 o:set-handler(
@@ -1043,18 +1123,18 @@ o:set-handler(
   as function(*)
 ~~~
 
-####  <a name="d1e1040" href="#ix_d1e1040">o:size</a>
+####  <a name="d1e1425" href="#ix_d1e1425">o:size</a>
 
 ~~~xquery
 o:size(
-  $element as array(*)?)
-  as item()*
+  $node as array(*)?)
+  as xs:integer
 ~~~
 
 Returns the size of contents (child nodes not attributes).
 
 
-####  <a name="d1e1399" href="#ix_d1e1399">o:sort</a>
+####  <a name="d1e1857" href="#ix_d1e1857">o:sort</a>
 
 ~~~xquery
 o:sort(
@@ -1069,64 +1149,98 @@ o:sort(
   as item()*
 ~~~
 
-####  <a name="d1e978" href="#ix_d1e978">o:tag</a>
+~~~xquery
+o:sort() as function(item()*) as item()*
+~~~
+
+####  <a name="d1e1318" href="#ix_d1e1318">o:tag</a>
 
 ~~~xquery
 o:tag(
-  $mu as array(*))
-  as item()
+  $node as array(*)?)
+  as item()?
 ~~~
 
-####  <a name="d1e964" href="#ix_d1e964">o:tail</a>
+####  <a name="d1e1332" href="#ix_d1e1332">o:tail</a>
 
 ~~~xquery
 o:tail(
-  $mu as array(*))
+  $node as array(*)?)
   as item()*
 ~~~
 
-####  <a name="d1e2105" href="#ix_d1e2105">o:text</a>
-
-~~~xquery
-o:text() as function(item()*) as item()*
-~~~
-
-Outputs the text value of `$nodes`.
-
+####  <a name="d1e1391" href="#ix_d1e1391">o:text</a>
 
 ~~~xquery
 o:text(
   $nodes as item()*)
-  as item()*
+  as xs:string?
 ~~~
 
 Outputs the text value of `$nodes`.
 
 
-####  <a name="d1e1275" href="#ix_d1e1275">o:tree-seq</a>
+####  <a name="d1e591" href="#ix_d1e591">o:transform</a>
+
+~~~xquery
+o:transform(
+  $nodes as item()*,
+  $rules as array(*)+)
+  as item()*
+~~~
+
+~~~xquery
+o:transform(
+  $nodes as item()*,
+  $rules as array(*)+,
+  $options as map(*))
+  as item()*
+~~~
+
+####  <a name="d1e555" href="#ix_d1e555">o:transformer</a>
+
+~~~xquery
+o:transformer(
+  $rules as item()*)
+  as function(*)
+~~~
+
+Execute the extractor stylesheet and and attach the node handlers
+to the correct nodes as defined by the rules.
+TODO: rename as this is the real transforming function!!!
+
+
+~~~xquery
+o:transformer(
+  $rules as array(*)+,
+  $options as map(*))
+  as function(*)
+~~~
+
+####  <a name="d1e2062" href="#ix_d1e2062">o:tree-seq</a>
 
 ~~~xquery
 o:tree-seq(
-  $mu as item()*)
+  $nodes as item()*)
   as item()*
 ~~~
 
 ~~~xquery
 o:tree-seq(
-  $mu as item()*,
+  $nodes as item()*,
   $children as function(*))
   as item()*
 ~~~
 
 ~~~xquery
 o:tree-seq(
-  $mu as item()*,
+  $nodes as item()*,
   $is-branch as function(*),
   $children as function(*))
   as item()*
 ~~~
 
-####  <a name="d1e1895" href="#ix_d1e1895">o:unwrap</a>
+####  <a name="d1e2410" href="#ix_d1e2410">o:unwrap</a>
 
 ~~~xquery
 o:unwrap() as function(item()*) as item()*
@@ -1139,57 +1253,65 @@ are passed through unmodified.
 
 ~~~xquery
 o:unwrap(
-  $content as item()*)
+  $node as array(*))
   as item()*
 ~~~
 
 Unwraps all nodes that are elements.
 
 
-####  <a name="d1e1861" href="#ix_d1e1861">o:wrap</a>
+####  <a name="d1e2377" href="#ix_d1e2377">o:wrap</a>
 
 ~~~xquery
 o:wrap(
-  $mu as array(*)?)
+  $element as array(*)?)
   as function(*)
 ~~~
 
 ~~~xquery
 o:wrap(
-  $content as item()*,
-  $mu as array(*)?)
+  $nodes as item()*,
+  $element as array(*)?)
   as item()*
 ~~~
 
-####  <a name="d1e658" href="#ix_d1e658">o:xml</a>
+####  <a name="d1e752" href="#ix_d1e752">o:xf-builder</a>
+
+~~~xquery
+o:xf-builder(
+  $transformer as function(item()*) as item()*)
+  as map(*)
+~~~
+
+####  <a name="d1e801" href="#ix_d1e801">o:xml</a>
 
 ~~~xquery
 o:xml(
-  $mu as item()*)
+  $nodes as item()*)
   as node()*
 ~~~
 
-Converts μ-nodes to XML nodes with the default name resolver.
+Converts mu-nodes to XML nodes with the default name resolver.
 
 
 ~~~xquery
 o:xml(
-  $mu as item()*,
+  $nodes as item()*,
   $builder as map(*))
   as node()*
 ~~~
 
-Converts μ-nodes to XML nodes using a map of options. Currently it will
+Converts mu-nodes to XML nodes using a map of options. Currently it will
 only use the option 'ns' whose value must be a namespace map and 'qname'
 function that translates strings into QNames.
 
 
-####  <a name="d1e2354" href="#ix_d1e2354">o:xslt</a>
+####  <a name="d1e3025" href="#ix_d1e3025">o:xslt</a>
 
 ~~~xquery
 o:xslt(
   $stylesheet as item()*)
-  as function(*)
+  as function(item()*) as item()*
 ~~~
 
 Returns a node transformer that transforms nodes using
@@ -1200,7 +1322,7 @@ an XSLT stylesheet.
 o:xslt(
   $stylesheet as item()*,
   $params as map(*))
-  as function(*)
+  as function(item()*) as item()*
 ~~~
 
 ~~~xquery
@@ -1208,11 +1330,20 @@ o:xslt(
   $nodes as item()*,
   $stylesheet as item()*,
   $params as map(*))
-  as function(*)
+  as item()*
 ~~~
 
 Transform nodes using XSLT stylesheet.
 
+
+####  <a name="d1e766" href="#ix_d1e766">o:xslt-builder</a>
+
+~~~xquery
+o:xslt-builder(
+  $rules as array(*)+,
+  $options as map(*))
+  as map(*)
+~~~
 
 
 
