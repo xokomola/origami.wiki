@@ -2,16 +2,18 @@
 
 * [Getting started](GettingStarted)
 * [Introduction](Introduction)
+* [Examples](Examples)
 
-# Documentation
+# Guide
 
-* [Concepts](Concepts)
 * [Mu documents](Mu)
-* [Builders](Builders)
 * [Node Transformers](Transformers)
+* [Builders](Builders)
 * [XML Namespace handling](Namespaces)
 * [Composing templates](Composing)
 * [Advanced subjects](Advanced)
+
+# Reference
+
 * [API](api/API)
-* [Examples](Examples)
 

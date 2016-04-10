@@ -1,3 +1,0 @@
-## Origami concepts
-
-> TODO

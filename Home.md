@@ -22,7 +22,6 @@ templating and how they could be implemented using Origami.
 But first I have to introduce the concept of mu-nodes. XML as a
 simple, generic data structure. A kind of micro-XML.
 
-* [Concepts](Concepts)
 * [Getting started](GettingStarted)
 * [Tutorial](Tutorial)
 * [Mu documents](Mu)
