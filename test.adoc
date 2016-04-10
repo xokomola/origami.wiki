@@ -1,0 +1,14 @@
+# Asciidoc test
+
+Hello
+
+## Level 
+
+[source,xquery]
+----
+let $foo = 10
+return
+	$foo * 2
+----
+
+Bla

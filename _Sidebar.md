@@ -12,6 +12,7 @@
 * [XML Namespace handling](Namespaces)
 * [Composing templates](Composing)
 * [Advanced subjects](Advanced)
+* [Asciidoc test](test.adoc)
 
 # Reference
 
