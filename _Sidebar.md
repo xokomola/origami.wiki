@@ -17,4 +17,5 @@
 # Reference
 
 * [API](api/API)
+* [test](test.adoc)
 
