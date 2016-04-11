@@ -1,8 +1,10 @@
-# Asciidoc test
+---
+---
+= Asciidoc test
 
 Hello
 
-## Level 
+== Level 
 
 [source,xquery]
 ----
